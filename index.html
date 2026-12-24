@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<title>KZN butterfly checklist</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Butterflies"><meta name="theme-color" content="#ffc61a">
+<style>
+@font-face{font-family:'Atkinson Hyperlegible';font-weight:400;font-style:normal;font-display:swap;src:url(atkinson-hyperlegible-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Atkinson Hyperlegible';font-weight:400;font-style:italic;font-display:swap;src:url(atkinson-hyperlegible-latin-400-italic.woff2) format('woff2')}
+@font-face{font-family:'Atkinson Hyperlegible';font-weight:700;font-style:normal;font-display:swap;src:url(atkinson-hyperlegible-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Gabarito';font-weight:600;font-style:normal;font-display:swap;src:url(gabarito-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Gabarito';font-weight:800;font-style:normal;font-display:swap;src:url(gabarito-latin-800-normal.woff2) format('woff2')}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#14120c);--ink:light-dark(#17140a,#f6f1e2);--soft:light-dark(#5f5a4b,#b5ad97);--line:light-dark(#e6e1d2,#353022);--sun:light-dark(#ffc61a,#f0b400);--teal:light-dark(#00857c,#2fd3c4);--wash:light-dark(#e2f7f3,#12312d);--band:light-dark(#e9e5d8,#2b271c);--field:light-dark(#fff,#211e15)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Atkinson Hyperlegible',Verdana,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gabarito,'Trebuchet MS',sans-serif;line-height:1.05;margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+button,select{cursor:pointer}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.in{max-width:1080px;margin:auto;padding-inline:max(16px,3vw)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--sun);color:#17140a;overflow:hidden}
+header .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:16px;align-items:center;padding-block:26px 24px}
+h1{font-size:clamp(32px,5.4vw,50px);font-weight:800}
+.count{margin:10px 0 14px;font-size:17px}
+.count b{font:800 clamp(44px,8vw,72px)/.95 Gabarito,sans-serif;margin-right:8px}
+.fam{display:grid;gap:2px}
+.fam a{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;padding:5px 0;color:inherit;text-decoration:none;font-size:15px;min-height:36px}
+.fam a:hover span:first-child{text-decoration:underline}
+.fam i{grid-column:1/-1;height:6px;background:#17140a26;border-radius:3px;overflow:hidden}
+.fam i::before{content:"";display:block;height:100%;width:var(--w,0%);background:#17140a;border-radius:3px;transition:width .3s}
+.big{width:118%;margin-right:-18%;transform:rotate(14deg);display:block}
+@media(max-width:560px){header .in{grid-template-columns:minmax(0,1fr);position:relative;padding-top:20px}.big{position:absolute;width:210px;right:-46px;top:6px;margin:0}h1{max-width:6.2em}.count{margin-top:22px}}
+</style>
+<header><div class="in">
+ <div>
+  <h1>KZN butterfly checklist</h1>
+  <p class="count"><b id="n">0</b>of <span id="tot"></span> species seen</p>
+  <nav class="fam" id="fam" aria-label="Jump to a family"></nav>
+ </div>
+ <svg class="big" viewBox="-200 -150 400 310" role="img" aria-label="Drawing of a green-banded swallowtail, black with a turquoise band">
+  <defs><clipPath id="fw"><path d="M6-22C40-92 112-140 178-134C190-131 188-112 176-92C158-58 142-22 112 2C76 18 34 10 6 2Z"/></clipPath>
+  <clipPath id="hw"><path d="M6 0C44-4 92-2 118 18C134 40 128 70 112 90C102 104 92 104 86 116C78 134 62 134 54 122C34 98 14 56 6 22Z"/></clipPath>
+  <g id="w"><g clip-path="url(#hw)"><path fill="#17140a" d="M0-10H140V140H0Z"/><path fill="#0fb8ab" d="M12 12C40 16 70 18 96 14L92 44C66 54 40 50 20 40Z"/><path fill="#5fe3d6" d="M12 12C40 16 70 18 96 14L95 22C66 28 38 26 13 19Z"/><g fill="#0fb8ab"><circle cx="112" cy="58" r="5"/><circle cx="102" cy="78" r="5"/><circle cx="86" cy="94" r="5"/><circle cx="68" cy="106" r="5"/></g></g>
+  <g clip-path="url(#fw)"><path fill="#241f10" d="M0-150H200V30H0Z"/><path fill="#0fb8ab" d="M22 10C44-8 70-34 88-66L108-58C98-28 80-2 62 20Z"/><path fill="#5fe3d6" d="M22 10C44-8 70-34 88-66L94-64C78-32 54-4 32 14Z"/><g fill="#0fb8ab"><ellipse cx="118" cy="-84" rx="8" ry="12" transform="rotate(35 118 -84)"/><ellipse cx="136" cy="-102" rx="6" ry="9" transform="rotate(40 136 -102)"/><circle cx="162" cy="-92" r="4"/><circle cx="150" cy="-68" r="4"/><circle cx="138" cy="-44" r="4"/><circle cx="124" cy="-22" r="4"/></g><path d="M8-20C60-70 110-110 176-130M8-16C60-50 120-76 172-92M8-10C60-26 110-36 146-44" fill="none" stroke="#000" stroke-width="1.6" opacity=".55"/></g></g></defs>
+  <use href="#w"/><use href="#w" transform="scale(-1 1)"/>
+  <path d="M0-34C-9-34-9-14-7 0C-6 30-4 62 0 76C4 62 6 30 7 0C9-14 9-34 0-34Z" fill="#17140a"/><circle cy="-38" r="8" fill="#17140a"/>
+  <path d="M-3-44C-10-74-22-92-36-104M3-44C10-74 22-92 36-104" fill="none" stroke="#17140a" stroke-width="2.6" stroke-linecap="round"/><circle cx="-37" cy="-105" r="4" fill="#17140a"/><circle cx="37" cy="-105" r="4" fill="#17140a"/>
+ </svg>
+</div></header>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .in{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;gap:8px;padding-block:10px}
+.bar input,.bar select{height:44px;border:1.5px solid var(--soft);border-radius:10px;background:var(--field);padding:0 12px;width:100%}
+.seg{display:flex;border:1.5px solid var(--soft);border-radius:10px;overflow:hidden}
+.seg button{border:0;background:var(--field);height:41px;padding:0 14px;white-space:nowrap}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:700}
+.seg button:focus-visible{outline-offset:-4px}
+@media(max-width:640px){.bar .in{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.bar{top:-102px}.bar input{grid-column:1/-1;order:9}.bar #seg{grid-column:1/-1}.seg button{flex:1;padding:0 6px;font-size:15px}}
+.meta{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;padding-block:10px 0;color:var(--soft);font-size:15px}
+.link{border:0;background:none;color:var(--teal);text-decoration:underline;padding:0 4px;min-height:44px}
+.meta .link{margin-left:auto}
+</style>
+<div class="bar"><div class="in">
+ <input id="q" type="search" placeholder="Search common or scientific name" aria-label="Search species" autocomplete="off">
+ <div class="seg" id="seg" role="group" aria-label="Show"><button data-v="all">All</button><button data-v="seen">Seen</button><button data-v="not">Not yet</button></div>
+ <div class="seg" id="view" role="group" aria-label="Layout"><button data-v="list">List</button><button data-v="grid">Photo grid</button></div>
+ <select id="hab" aria-label="Habitat"><option value="">Any habitat</option><option value="C">Coastal belt</option><option value="F">Forest</option><option value="S">Bushveld</option><option value="G">Grassland</option></select>
+</div></div>
+
+<style>
+main{padding-bottom:40px}
+section{scroll-margin-top:76px;padding-top:26px}
+@media(max-width:640px){section{scroll-margin-top:76px}}
+h2{font-size:30px;font-weight:800}
+h2 small{font:400 16px 'Atkinson Hyperlegible',sans-serif;color:var(--soft);margin-left:8px}
+h3{font-size:20px;font-weight:600;margin:20px 0 0;background:var(--band);padding:12px 14px;border-radius:8px}
+ul{list-style:none;margin:0;padding:0}
+@media(min-width:900px){ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:36px;align-items:start}}
+li{border-bottom:1px solid var(--line);content-visibility:auto;contain-intrinsic-size:auto 105px}
+.row{display:grid;grid-template-columns:104px minmax(0,1fr) 60px;align-items:center;gap:12px;padding:6px 0}
+.ph{width:104px;aspect-ratio:1;border:0;border-radius:8px;padding:0;background-color:var(--band);display:grid;place-items:center;color:var(--soft);font-size:13px;line-height:1.2}
+.nm{border:0;background:none;text-align:left;padding:8px 0;align-self:stretch}
+.nm b{display:block;font-size:18px;line-height:1.2}.nm em{display:block;color:var(--soft)}
+.nm .h{color:var(--soft);font-size:14px;display:block}
+.nm:hover b{text-decoration:underline}
+label.t{display:grid;place-items:center;min-height:60px;cursor:pointer;position:relative}
+.t input{position:absolute;opacity:0;width:1px;height:1px}
+.t svg{width:46px;height:38px;fill:transparent;stroke:var(--soft);stroke-width:1.6;stroke-linejoin:round;transition:fill .15s}
+.t:hover svg{stroke:var(--teal)}
+.t input:checked+svg{fill:var(--teal);stroke:var(--teal)}
+.t input:focus-visible+svg{outline:3px solid var(--teal);outline-offset:1px;border-radius:6px}
+li.on{background:var(--wash)}
+.ft{display:flex;align-items:center;gap:8px;padding:0 8px 6px 116px}
+.ft button{border:0;background:none;color:var(--teal);text-decoration:underline;min-height:44px;padding:0;font-size:15px}
+.grid ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;padding-top:12px}
+@media(max-width:480px){.grid ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.grid .nm b{font-size:14px}}
+.grid li{border:0;contain-intrinsic-size:auto 200px;border-radius:8px}
+.grid .row{display:block;position:relative;padding:0}
+.grid .ph{width:100%}
+.grid .nm{width:100%;padding:6px 4px 8px}.grid .nm b{font-size:15px}.grid .nm em,.grid .nm .h,.grid .ft{display:none}
+.grid label.t{position:absolute;right:4px;top:4px;min-height:0;width:44px;height:44px;border-radius:50%;background:var(--bg)}
+.grid .t svg{width:32px;height:27px}
+dialog{border:0;padding:0;background:var(--bg);color:var(--ink);width:min(760px,100vw);max-width:none;max-height:100dvh;margin:auto;border-radius:16px;overflow-y:auto}
+dialog::backdrop{background:#000b}
+@media(max-width:640px){dialog{height:100dvh;border-radius:0}}
+.vh{display:flex;justify-content:space-between;align-items:start;gap:12px;padding:16px 16px 10px;position:sticky;top:0;background:var(--bg);z-index:1}
+.vh h2{font-size:26px}.vh em{color:var(--soft)}
+dialog button,dialog .ext{min-height:44px;border:1.5px solid var(--soft);border-radius:10px;background:var(--field);padding:0 14px;color:var(--ink);display:inline-grid;place-items:center;text-decoration:none;font-size:16px}
+.vp figure{margin:0 0 14px}.vp figure div{width:100%;max-height:74vh;background-color:var(--band);margin:auto}
+.vp figcaption{padding:4px 16px;font-size:14px;color:var(--soft);overflow-wrap:anywhere}.vp a{color:inherit}
+.vp p{padding:40px 16px;margin:0;background:var(--band)}
+.vi{padding:0 16px 8px}.vi p{margin:0 0 6px}
+.vb{display:grid;grid-template-columns:1fr 1.6fr 1fr;gap:8px;padding:12px 16px max(12px,env(safe-area-inset-bottom));position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--line)}
+.vb #vs[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:var(--bg);font-weight:700}
+.log{font-size:15px;overflow-wrap:anywhere}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:2px 8px 14px 116px}
+form label{font-size:14px;color:var(--soft)}form .w{grid-column:1/-1}
+form input,form textarea{display:block;width:100%;min-height:44px;border:1.5px solid var(--soft);border-radius:8px;background:var(--field);color:var(--ink);font-size:16px;padding:8px 10px}
+form button{min-height:44px;border:0;border-radius:8px;background:var(--ink);color:var(--bg);font-weight:700;padding:0 14px}
+form button.q{background:none;color:var(--teal);text-decoration:underline;font-weight:400}
+@media(max-width:480px){form{padding-left:8px}}
+#none{padding:40px 0;font-size:18px}
+footer{background:var(--sun);color:#17140a;padding-block:26px}footer p{margin:0 0 10px;max-width:68ch}footer a{color:inherit}
+#toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:12px;padding:4px 8px 4px 16px;display:flex;align-items:center;gap:6px;width:max-content;max-width:calc(100vw - 24px);z-index:9}
+#toast button{border:0;background:none;color:inherit;font-weight:700;text-decoration:underline;min-height:44px;padding:0 8px;white-space:nowrap}
+</style>
+<main class="in">
+ <div class="meta"><span id="shown" aria-live="polite"></span><span id="save"></span><button class="link" id="copy">Copy my list</button><button class="link" id="bk" style="margin-left:0">Backup and import</button></div>
+ <div id="list"></div>
+ <p id="none" hidden>No butterflies match. <button class="link" id="clear">Clear search and filters</button></p>
+</main>
+<footer><div class="in">
+ <p><b>Where the list comes from.</b> Every species marked for KwaZulu-Natal in the national checklist in <a href="https://www.sanbi.org/wp-content/uploads/2018/04/biodiversity13butterflies.pdf">SANBI Biodiversity Series 13</a>. Subspecies are merged into one line, and Morant's Blue is left out because the book lists it as extinct.</p>
+ <p><b>Names may differ from your field guide.</b> Newer guides call Charaxes "emperors", bars "silverlines" and Aloeides coppers "russets". Searching those words works here too. The three Gegenes skippers already use the newer name, dodger. When in doubt, match the scientific name.</p>
+ <p><b>Photos.</b> From iNaturalist observers, who are credited under each picture with its Creative Commons licence. Names on the photos come from iNaturalist's identifiers, so treat a match with a small blue or skipper as a good lead and compare the similar species beside it. <span id="nop"></span> species have no openly licensed photo yet.</p>
+ <p>Habitats are the broad ones given in the checklist.</p>
+</div></footer>
+<dialog id="v" aria-labelledby="vn"><div class="vh"><div><h2 id="vn"></h2><em id="ve"></em></div><button id="vx">Close</button></div><div class="vp" id="vp"></div><div class="vi"><p id="vt"></p><p><a class="ext" id="vl" target="_blank" rel="noopener">More photos on iNaturalist</a></p></div><div class="vb"><button id="vb">Previous</button><button id="vs"></button><button id="vf">Next</button></div></dialog>
+<style>#b{width:min(560px,100vw)}#b .vi p{margin:0 0 12px}#b textarea{width:100%;border:1.5px solid var(--soft);border-radius:10px;background:var(--field);padding:10px;font-size:16px}#b .br{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}#b h3{margin:8px 0 10px}#b input[type=file]{font-size:16px;max-width:100%}</style>
+<dialog id="b" aria-labelledby="bh"><div class="vh"><h2 id="bh">Backup and import</h2><button id="bx">Close</button></div><div class="vi">
+<h3>Back up</h3><p>Your ticks live only on this phone. Save a backup now and then, for example to Files or a note.</p><div class="br"><button id="bs">Save backup file</button><button id="bc">Copy backup</button></div>
+<h3>Import</h3><p>Paste a backup, or a list copied with "Copy my list" in the Claude version. It adds to what you have and removes nothing.</p><textarea id="bt" rows="5" aria-label="List or backup to import"></textarea><div class="br" style="margin-top:8px"><button id="bi">Import pasted text</button></div><p><label>Or choose a backup file<br><input type="file" id="bf" accept=".json,.txt,application/json,text/plain"></label></p><p id="bm" role="status"></p></div></dialog>
+<div id="toast" role="status" hidden><span></span><button id="tadd">Add details</button><button id="tundo">Undo</button></div>
+
+<script type="text/plain" id="data">
+#Swallowtails|Papilionidae
+=Swallowtails and swordtails
+Papilio constantinus|Constantine's Swallowtail|SFC
+Papilio dardanus|Mocker Swallowtail|F
+Papilio demodocus|Citrus Swallowtail|CFSG
+Papilio echerioides|White-banded Swallowtail|F
+Papilio euphranor|Forest Swallowtail|F
+Papilio nireus|Green-banded Swallowtail|FCS
+Papilio ophidicephalus|Emperor Swallowtail|F
+Graphium angolanus|Angola White-lady Swordtail|S
+Graphium antheus|Large Striped Swordtail|FC
+Graphium colonna|Mamba Swordtail|C
+Graphium leonidas|Veined Swordtail|FCS
+Graphium morania|Small White-lady Swordtail|SC
+Graphium policenes|Small Striped Swordtail|CSF
+Graphium porthaon|Cream Striped Swordtail|CFS
+#Whites and yellows|Pieridae
+=Migrants and grass yellows
+Catopsilia florella|African Migrant|CFSG
+Colias electo|African Clouded Yellow|CFSG
+Eurema brigitta|Broad-bordered Grass Yellow|SGC
+Eurema desjardinsii|Angled Grass Yellow|SCG
+Terias hecabe|Common Grass Yellow|CSG
+=Tips
+Colotis agoye|Speckled Sulphur Tip|SC
+Colotis amata|Topaz Tip|CS
+Colotis antevippe|Red Tip|CSF
+Colotis auxo|Sulphur Orange Tip|CS
+Colotis celimene|Lilac Tip|S
+Colotis danae|Scarlet Tip|CS
+Colotis eris|Banded Gold Tip|CFSG
+Colotis erone|Coast Purple Tip|C
+Colotis euippe|Smoky Orange Tip|CFSG
+Colotis evagore|Small Orange Tip|CS
+Colotis evenina|Common Orange Tip|SGC
+Colotis ione|Bushveld Purple Tip|SC
+Colotis pallene|Bushveld Orange Tip|SC
+Colotis regina|Queen Purple Tip|S
+Colotis subfasciatus|Lemon Tip|SGC
+Colotis vesta|Veined Tip|SC
+=Vagrants
+Eronia cleodora|Vine-leaf Vagrant|CSF
+Eronia leda|Autumn-leaf Vagrant|CS
+Nepheronia argia|Large Vagrant|CSF
+Nepheronia buquetii|Buquet's Vagrant|CS
+Nepheronia thalassina|Cambridge Vagrant|CFS
+=Whites and dotted borders
+Appias epaphia|Diverse Rainforest White|CFS
+Appias sabina|Albatross Rainforest White|CFS
+Belenois aurota|Brown-veined White|CFSG
+Belenois creona|African Common White|CSG
+Belenois gidica|African Veined White|FCS
+Belenois thysa|False Dotted Border|C
+Belenois zochalia|Forest White|FCS
+Dixeia charina|African Small White|FCS
+Dixeia doxo|Black-veined Small White|S
+Dixeia pigea|Ant-heap Small White|CS
+Dixeia spilleri|Spiller's Sulphur Yellow|CS
+Leptosia alcesta|African Wood White|CSF
+Mylothris agathina|Common Dotted Border|CSGF
+Mylothris rueppellii|Twin Dotted Border|FCS
+Mylothris trimenia|Trimen's Dotted Border|FC
+Pinacopteryx eriphia|Zebra White|CSG
+Pontia helice|Meadow White|CFSG
+#Brush-footed butterflies|Nymphalidae
+=Monarchs and friars
+Danaus chrysippus|African Monarch|CFSG
+Amauris albimaculata|Layman Friar|CS
+Amauris echeria|Chief Friar|FCS
+Amauris niavius|Common Friar|SC
+Amauris ochlea|Novice Friar|CSF
+=Acraeas
+Acraea acara|Acara Acraea|CS
+Acraea acrita|Fiery Acraea|CS
+Acraea aganice|Common Wanderer|CSF
+Acraea aglaonice|Clear-spotted Acraea|SC
+Acraea anemosa|Broad-bordered Acraea|CS
+Acraea axina|Little Acraea|SC
+Acraea boopis|Rainforest Acraea|F
+Acraea caldarena|Black-tipped Acraea|SC
+Acraea horta|Garden Acraea|FCSG
+Acraea machequena|Machequena Acraea|SC
+Acraea natalica|Natal Acraea|CS
+Acraea neobule|Wandering Donkey Acraea|SGC
+Acraea nohara|Light-red Acraea|G
+Acraea oncaea|Window Acraea|CS
+Acraea petraea|Blood-red Acraea|C
+Acraea rabbaiae|Southern Clear-wing Acraea|C
+Acraea satis|East Coast Acraea|C
+Acraea stenobea|Suffused Acraea|SG
+Acraea violarum|Speckled Red Acraea|SG
+Telchinia alalonga|Long-winged Orange Acraea|G
+Telchinia anacreon|Orange Acraea|G
+Telchinia cabira|Yellow-banded Acraea|CSF
+Telchinia cerasa|Treetop Acraea|C
+Telchinia encedon|White-barred Acraea|CS
+Telchinia esebria|Dusky Acraea|FC
+Telchinia igola|Dusky-veined Acraea|CF
+Telchinia obeira|Pale-yellow Acraea|SC
+Telchinia rahira|Marsh Acraea|GSC
+Telchinia serena|Dancing Acraea|CSF
+=Leopards and polka dot
+Lachnoptera ayresii|Blotched Leopard|FC
+Pardopsis punctatissima|Polka Dot|GCF
+Phalanta eurytis|Forest Leopard|CF
+Phalanta phalantha|Common Leopard|CFSG
+=Charaxes
+Charaxes achaemenes|Bushveld Charaxes|SC
+Charaxes brutus|White-barred Charaxes|FCS
+Charaxes candiope|Green-veined Charaxes|FCSG
+Charaxes castor|Giant Charaxes|SC
+Charaxes cithaeron|Blue-spotted Charaxes|FC
+Charaxes druceanus|Silver-barred Charaxes|CF
+Charaxes etesipe|Scarce Forest Charaxes|CSF
+Charaxes ethalion|Satyr Charaxes|CFS
+Charaxes jahlusa|Pearl-spotted Charaxes|CS
+Charaxes jasius|Foxy Charaxes|SGC
+Charaxes karkloof|Karkloof Charaxes|F
+Charaxes phaeus|Demon Charaxes|SC
+Charaxes protoclea|Flame-bordered Charaxes|C
+Charaxes vansoni|Van Son's Charaxes|S
+Charaxes varanes|Pearl Charaxes|FCS
+Charaxes violetta|Violet-spotted Charaxes|CS
+Charaxes xiphares|Forest-king Charaxes|F
+Charaxes zoolina|Club-tailed Charaxes|FSC
+Euxanthe wakefieldi|Forest Queen|CSF
+=Pansies, commodores and diadems
+Catacroptera cloanthe|Pirate|GSC
+Hypolimnas anthedon|Variable Diadem|FCS
+Hypolimnas deceptor|Deceptive Diadem|C
+Hypolimnas misippus|Common Diadem|CFSG
+Junonia hierta|Yellow Pansy|CFSG
+Junonia natalica|Brown Pansy|CFS
+Junonia oenone|Blue Pansy|CSG
+Junonia orithya|Eyed Pansy|SGC
+Junonia terea|Soldier Pansy|CS
+Junonia tugela|Leaf Commodore|FS
+Precis antilope|Darker Commodore|SF
+Precis archesia|Garden Commodore|FCGS
+Precis ceryne|Marsh Commodore|SG
+Precis octavia|Gaudy Commodore|GSF
+Salamis anacardii|Clouded Mother-of-Pearl|FCS
+Salamis parhassus|Common Mother-of-Pearl|FCS
+=Admirals and painted lady
+Antanartia hippomene|Southern Short-tailed Admiral|FC
+Antanartia schaeneia|Long-tailed Admiral|FC
+Vanessa cardui|Painted Lady|CFSG
+=Jokers, pipers and tree nymphs
+Byblia anvatara|Common Joker|CSG
+Byblia ilithyia|Spotted Joker|CSG
+Eurytela dryope|Golden Piper|CFS
+Eurytela hiarbas|Pied Piper|FCS
+Sevenia boisduvali|Boisduval's Tree Nymph|CFS
+Sevenia moranti|Morant's Tree Nymph|FCS
+Sevenia natalensis|Natal Tree Nymph|FCS
+Sevenia rosa|Rosa's Tree Nymph|C
+=Sailers, gliders and foresters
+Cymothoe alcimeda|Trimen's Glider|F
+Cymothoe coranus|Blonde Glider|FC
+Euphaedra neophron|Gold-banded Forester|C
+Euryphura achlys|Mottled-green Nymph|CF
+Hamanumida daedalus|Guinea-fowl|SC
+Neptis goochi|Streaked Sailer|CSF
+Neptis jordani|Jordan's Sailer|C
+Neptis kiriakoffi|Kiriakoff's Sailer|C
+Neptis laeta|Common Sailer|CSF
+Neptis saclava|Spotted Sailer|CSF
+Pseudacraea boisduvalii|Boisduval's False Acraea|CFS
+Pseudacraea eurytus|Wanderer False Acraea|CSF
+Pseudacraea lucretia|Southern False Acraea|CF
+=Snout
+Libythea labdaca|African Snout|FCS
+=Browns, ringlets and widows
+Aeropetes tulbaghia|Mountain Pride|G
+Bicyclus anynana|Squinting Bush Brown|CSF
+Bicyclus ena|Grizzled Bush Brown|CS
+Bicyclus safitza|Common Bush Brown|FCS
+Cassionympha cassius|Rainforest Brown|FCS
+Coenyra aurantiaca|Pondo Shadefly|CF
+Coenyra hebe|Zulu Shadefly|CS
+Dingana alaedeus|Wakkerstroom Widow|G
+Dingana dingana|Dingaan's Widow|G
+Dira oxylus|Pondoland Widow|G
+Gnophodes betsimena|Yellow-banded Evening Brown|FC
+Heteropsis perspicua|Eyed Bush Brown|SGC
+Melanitis leda|Common Evening Brown|FCSG
+Neita lotenia|Loteni Brown|G
+Neita neita|Neita Brown|GS
+Paralethe dendrophilus|Bush Beauty|FC
+Paternympha narycia|Small Hillside Brown|GS
+Physcaeneura panda|Dark-webbed Ringlet|S
+Pseudonympha gaika|Gaika Brown|G
+Pseudonympha machacha|Machacha Brown|G
+Pseudonympha magoides|False Silver-bottom Brown|G
+Pseudonympha paludis|Paludis Brown|G
+Pseudonympha penningtoni|Pennington's Brown|G
+Pseudonympha poetula|Drakensberg Brown|G
+Pseudonympha varii|Vári's Brown|G
+Serradinga clarki|Drakensberg Widow|G
+Stygionympha curlei|Curle's Brown|G
+Stygionympha scotina|Eastern Hillside Brown|G
+Stygionympha wichgrafi|Wichgraf's Brown|GC
+Torynesis pringlei|Pringle's Widow|G
+Ypthima asterope|African Ringlet|CS
+Ypthima granulosa|Granular Ringlet|SC
+Ypthima impura|Bushveld Ringlet|SG
+#Blues, coppers and hairstreaks|Lycaenidae
+=Zulus, buffs and rocksitters
+Alaena amazoula|Southern Yellow Zulu|C
+Baliochila aslanga|Common Buff|CF
+Baliochila lipara|Lipara Buff|C
+Cnodontes penningtoni|Pennington's Buff|SC
+Deloneura millari|Millar's Buff|C
+Durbania amakosa|Amakosa Rocksitter|GCS
+Durbania limbata|Natal Rocksitter|G
+Ornipholidotos peucetia|White Mimic|C
+Pentila tropicalis|Southern Spotted Buff|C
+Teriomima zuluana|Zulu Buff|C
+=Woolly legs, purples and skollies
+Aslauga australis|Southern Purple|C
+Lachnocnema bibulus|Common Woolly Legs|CS
+Lachnocnema durbani|D'Urban's Woolly Legs|CS
+Lachnocnema laches|Southern Pied Woolly Legs|CS
+Thestor basutus|Basuto Skolly|GS
+=Coppers, opals, scarlets and bars
+Aloeides aranda|Aranda Copper|CSG
+Aloeides damarensis|Mashona Copper|S
+Aloeides dryas|Dryas Copper|GF
+Aloeides henningi|Henning's Copper|GS
+Aloeides mbuluensis|Mbulu Copper|G
+Aloeides merces|Wakkerstroom Copper|G
+Aloeides molomo|Molomo Copper|SG
+Aloeides oreas|Oreas Copper|G
+Aloeides penningtoni|Pennington's Copper|G
+Aloeides susanae|Susan's Copper|G
+Aloeides swanepoeli|Swanepoel's Copper|SGC
+Aloeides taikosama|Dusky Copper|SGC
+Aloeides titei|Tite's Copper|G
+Aloeides trimeni|Trimen's Copper|G
+Aphnaeus hutchinsonii|Hutchinson's Highflier|S
+Axiocerses amanga|Bush Scarlet|SG
+Axiocerses croesus|Dark-banded Scarlet|C
+Axiocerses tjoane|Common Scarlet|CSG
+Chloroselas mazoensis|Purple Gem|S
+Chloroselas pseudozeritis|Brilliant Gem|CS
+Chrysoritis aethon|Lydenburg Opal|G
+Chrysoritis lycegenes|Mooi River Opal|G
+Chrysoritis lyncurium|Tsomo River Opal|G
+Chrysoritis natalensis|Natal Opal|CG
+Chrysoritis oreas|Drakensberg Daisy Copper|G
+Chrysoritis orientalis|Eastern Opal|G
+Chrysoritis pelion|Machacha Opal|G
+Chrysoritis phosphor|Scarce Scarlet|
+Cigaritis apelles|Rusty Bar|C
+Cigaritis ella|Ella's Bar|CSG
+Cigaritis mozambica|Mozambique Bar|CSG
+Cigaritis natalensis|Natal Bar|CSG
+Cigaritis phanes|Silver Bar|SG
+Crudaria leroma|Silver-spotted Grey|CSG
+Lycaena clarki|Eastern Sorrel Copper|GS
+=Sapphires, hairstreaks and playboys
+Capys alphaeus|Orange-banded Protea-butterfly|G
+Capys disjunctus|Russet Protea-butterfly|GCS
+Capys penningtoni|Pennington's Protea-butterfly|G
+Deudorix antalus|Brown Playboy|CFSG
+Deudorix dariaves|Black-and-Orange Playboy|CS
+Deudorix dinochares|Apricot Playboy|CS
+Deudorix dinomenes|Orange Playboy|C
+Deudorix diocles|Orange-barred Playboy|CS
+Deudorix penningtoni|Pennington's Playboy|CS
+Deudorix vansoni|Van Son's Playboy|CS
+Hypolycaena buxtoni|Buxton's Hairstreak|C
+Hypolycaena lochmophila|Coastal Hairstreak|CF
+Hypolycaena philippus|Purple-brown Hairstreak|CFS
+Iolaus aemulus|Short-barred Sapphire|C
+Iolaus alienus|Brown-line Sapphire|S
+Iolaus diametra|Natal Yellow-banded Sapphire|S
+Iolaus lulua|White-spotted Sapphire|C
+Iolaus mimosae|Mimosa Sapphire|S
+Iolaus pallene|Saffron Sapphire|S
+Iolaus sidus|Red-line Sapphire|CS
+Iolaus silarus|Straight-line Sapphire|SC
+Iolaus silas|Southern Sapphire|C
+Iolaus trimeni|Trimen's Sapphire|SG
+Leptomyrina gorgias|Common Black-eye|GSC
+Leptomyrina hirundo|Tailed Black-eye|CSG
+Myrina dermaptera|Lesser Fig-tree Blue|CSF
+Myrina silenus|Common Fig-tree Blue|CSGF
+Stugeta bowkeri|Bowker's Sapphire|S
+=Hairtails
+Anthene amarah|Black-striped Hairtail|CFSG
+Anthene butleri|Pale Hairtail|CFSG
+Anthene contrastata|Mashuna Hairtail|SG
+Anthene definita|Common Hairtail|CGS
+Anthene kersteni|Kersten's Hairtail|C
+Anthene lemnos|Large Hairtail|C
+Anthene liodes|Liodes Hairtail|CS
+Anthene millari|Millar's Hairtail|CSG
+Anthene minima|Little Hairtail|SC
+Anthene otacilia|Otacilia Hairtail|CS
+Anthene princeps|Cupreous Hairtail|CSG
+Anthene talboti|Talbot's Hairtail|S
+=Blues, bronzes and pies
+Actizera lucida|Rayed Blue|CSFG
+Azanus jesous|Topaz-spotted Blue|CSG
+Azanus mirza|Mirza Blue|CS
+Azanus moriqua|Thorn-tree Blue|CSG
+Azanus natalensis|Natal Spotted Blue|SC
+Azanus ubaldus|Velvet-spotted Blue|GS
+Brephidium metophis|Tinktinkie Blue|
+Cacyreus lingeus|Bush Bronze|FCS
+Cacyreus marshalli|Geranium Bronze|FCSG
+Cacyreus tespis|Water Bronze|G
+Cacyreus virilis|Mocker Bronze|S
+Chilades trochylus|Grass Jewel Blue|CSG
+Cupidopsis cissus|Common Meadow Blue|CFSG
+Cupidopsis jobates|Tailed Meadow Blue|CGS
+Eicochrysops hippocrates|White-tipped Blue|CSF
+Eicochrysops messapus|Cupreous Blue|CSG
+Euchrysops barkeri|Barker's Smoky Blue|CS
+Euchrysops dolorosa|Sabi Smoky Blue|GCS
+Euchrysops malathana|Common Smoky Blue|CSG
+Euchrysops osiris|Osiris Smoky Blue|SC
+Euchrysops subpallida|Ashen Smoky Blue|S
+Harpendyreus noquasa|Marsh Blue|G
+Harpendyreus tsomo|Tsomo Blue|G
+Lampides boeticus|Long-tailed Blue|CFSG
+Lepidochrysops asteris|Brilliant Blue|G
+Lepidochrysops ignota|Zulu Blue|GS
+Lepidochrysops ketsi|Ketsi Blue|GC
+Lepidochrysops patricia|Patrician Blue|CSG
+Lepidochrysops pephredo|Estcourt Blue|G
+Lepidochrysops plebeia|Twin-spot Blue|SGC
+Lepidochrysops procera|Potchefstroom Blue|G
+Lepidochrysops swanepoeli|Swanepoel's Blue|G
+Lepidochrysops tantalus|King Blue|G
+Lepidochrysops variabilis|Variable Blue|G
+Leptotes brevidentatus|Short-toothed Blue|CFSG
+Leptotes pirithous|Common Blue|CFSG
+Leptotes pulchra|Sesbania Blue|CG
+Oraidium barberae|Dwarf Blue|CSG
+Orachrysops ariadne|Karkloof Blue|G
+Orachrysops lacrimosa|Restless Blue|G
+Orachrysops nasutus|Nosy Blue|G
+Orachrysops subravus|Grizzled Blue|G
+Pseudonacaduba sichela|Dusky Blue|CS
+Tarucus bowkeri|Bowker's Blue|CG
+Tarucus sybaris|Dotted Blue|CGS
+Tuxentius calice|White Pie|S
+Tuxentius melaena|Black Pie|
+Uranothauma nubifer|Black Heart|GS
+Zintha hintza|Hintza Blue|S
+Zizeeria knysna|Sooty Blue|CFSG
+Zizina otis|Clover Blue|CSG
+Zizula hylax|Gaika Blue|CFSG
+#Skippers|Hesperiidae
+=Policemen
+Coeliades anchises|One-pip Policeman|FSC
+Coeliades forestan|Striped Policeman|CSGF
+Coeliades keithloa|Red-tab Policeman|CF
+Coeliades libeon|Spotless Policeman|CS
+Coeliades lorenzo|Maputo Policeman|CF
+Coeliades pisistratus|Two-pip Policeman|CSGF
+=Flats, elfins and sandmen
+Abantis bicolor|Bicoloured Skipper|FC
+Abantis paradisea|Paradise Skipper|CS
+Abantis tettensis|Spotted Velvet Skipper|SC
+Abantis venosa|Veined Skipper|FSC
+Calleagris kobela|Mrs Raven's Flat|F
+Caprona pillaana|Ragged Skipper|SC
+Celaenorrhinus mokeezi|Large Flat|FC
+Eagris nottoana|Rufous-winged Flat|FC
+Eretis djaelaelae|Marbled Elf|CFS
+Eretis umbra|Small Marbled Elf|CGS
+Gomalia elma|Green-marbled Sandman|SCGF
+Leucochitonea levubu|White-cloaked Skipper|SC
+Netrobalane canopus|Buff-tipped Skipper|FCS
+Sarangesa motozi|Forest Elfin|FCS
+Sarangesa phidyle|Small Elfin|FCS
+Sarangesa ruona|Ruona Elfin|CFS
+Sarangesa seineri|Dark Elfin|CFS
+Spialia asterodia|Star Sandman|SG
+Spialia confusa|Confusing Sandman|CSF
+Spialia delagoae|Delagoa Sandman|SFC
+Spialia depauperata|Wandering Sandman|SG
+Spialia diomus|Common Sandman|CFSG
+Spialia dromus|Forest Sandman|CS
+Spialia mafa|Mafa Sandman|SG
+Spialia secessus|Wolkberg Sandman|SG
+Spialia spio|Mountain Sandman|CFSG
+Tagiades flesus|Clouded Flat|FCS
+=Sylphs and rangers
+Astictopterus inornatus|Modest Sylph|FC
+Kedestes barberae|Barber's Ranger|SG
+Kedestes callicles|Pale Ranger|CFS
+Kedestes chaca|Shaka's Ranger|G
+Kedestes lenis|Unique Ranger|G
+Kedestes macomo|Macomo Ranger|CSFG
+Kedestes mohozutza|Fulvous Ranger|G
+Kedestes nerva|Scarce Ranger|GS
+Kedestes niveostriga|Dark Ranger|GCS
+Kedestes wallengrenii|Wallengren's Ranger|GS
+Metisella aegipan|Mountain Sylph|G
+Metisella malgacha|Grassveld Sylph|G
+Metisella meninx|Marsh Sylph|G
+Metisella metis|Gold-spotted Sylph|FCS
+Metisella syrinx|Bamboo Sylph|G
+Tsitana tsita|Dismal Sylph|GCS
+=Darts, nightfighters, hoppers and swifts
+Acleros mackenii|Macken's Dart|FCS
+Andronymus neander|Nomad Dart|SF
+Artitropa erinnys|Bush Nightfighter|CF
+Borbo borbonica|Olive-haired Swift|CFS
+Borbo detecta|Rusty Swift|CFS
+Borbo fallax|False Swift|CF
+Borbo fatuellus|Long-horned Swift|CFS
+Borbo ferruginea|Ferrous Swift|CF
+Borbo gemella|Twin Swift|FCS
+Borbo holtzi|Variable Swift|CS
+Borbo lugens|Lesser-horned Swift|C
+Borbo micans|Marsh Swift|C
+Fresna nyassae|Variegated Acraea Hopper|SCF
+Gegenes hottentota|Marsh Dodger|GSC
+Gegenes niso|Common Dodger|CSG
+Gegenes pumilio|Dark Dodger|GSC
+Moltena fiara|Strelitzia Nightfighter|CF
+Parnara naso|Water Watchman|CFS
+Parosmodes morantii|Morant's Orange|CFS
+Pelopidas mathias|Black-banded Swift|CFS
+Pelopidas thrax|White-banded Swift|CFSG
+Platylesches ayresii|Peppered Hopper|GS
+Platylesches moritili|Honey Hopper|CSF
+Platylesches neba|Flower-girl Hopper|CSF
+Platylesches robustus|Robust Hopper|CSF
+Zenonia zeno|Orange-spotted Hopper|CFS
+Zophopetes dysmephila|Palm-tree Nightfighter|CS
+</script>
+<script type="application/json" id="photos">{"H":[2660,2280,2660,2660,2660,2280,2280,2280,2660,1900,2660,2280,2660,2280,2280,2280,2280,2280,2280,2660,2660,2280,2280,1900,2280,1900,1900,1900,1900,1900,1900,1900,1900,1900,2280,2280,1900,1900,1900,1900,2280,2280,2280,2280,1900,2280,2280,2280,760],"S":{"papilio-constantinus":{"t":[0,0,2],"p":[[0,0,0,500,333,"cc-by-nc","Bart Wursten",262024654],[0,500,0,444,380,"cc-by-nc","Craig Peter",516495366],[0,944,0,500,370,"cc-by-nc","steveball",125382225]]},"papilio-dardanus":{"t":[0,1,2],"p":[[0,0,380,500,334,"cc-by-nc","jean hirons",259120628],[0,500,380,340,380,"cc-by-nc","brianrode",724022883],[0,840,380,368,380,"cc-by-nc","ugqira52-",610760038]]},"papilio-demodocus":{"t":[0,2,2],"p":[[0,0,760,500,375,"cc-by-nc","magdastlucia",13053317],[0,500,760,500,333,"cc-by-nc","Marie Delport",151380844]]},"papilio-echerioides":{"t":[0,3,2],"p":[[0,1000,760,500,333,"cc-by","avocat",21822990],[0,0,1140,500,333,"cc-by-nc","Will Richardson",614189409],[0,500,1140,407,380,"cc-by-nc","maritzasouthafrica",754881869]]},"papilio-euphranor":{"t":[0,4,2],"p":[[0,907,1140,486,380,"cc-by-nc","Russ Hoverman",244320412],[0,0,1520,371,371,"cc-by-nc","Richard Johnstone",309375603]]},"papilio-nireus":{"t":[0,5,2],"p":[[0,371,1520,500,375,"cc-by","Matt Muir",3994929],[0,871,1520,500,333,"cc-by-nc","Heinrich Human",384370178]]},"papilio-ophidicephalus":{"t":[0,6,2],"p":[[0,0,1900,500,354,"cc-by-nc","Corné Rautenbach",471541660],[0,500,1900,500,333,"cc-by-nc","Heather and Andrew Hodgson",776789107]]},"graphium-angolanus":{"t":[0,7,2],"p":[[0,1000,1900,500,376,"cc-by-nc","rguinness",230678243],[0,0,2280,500,333,"cc-by-nc","sandilombard",771877353]]},"graphium-antheus":{"t":[0,8,2],"p":[[1,0,0,500,375,"cc0","Innes Buchner",763882220],[1,500,0,500,333,"cc-by-nc","John Wilkinson",58263728]]},"graphium-colonna":{"t":[0,9,2],"p":[[1,1000,0,500,333,"cc-by-nc","Martin Grimm",892691],[1,0,380,500,380,"cc-by-nc","ugqira52-",610762099]]},"graphium-leonidas":{"t":[0,10,2],"p":[[1,500,380,500,271,"cc-by-nc","Peter Small",453225848],[1,1000,380,482,380,"cc-by-nc","Fanie du Plessis",249903646]]},"graphium-morania":{"t":[0,11,2],"p":[[1,0,760,482,380,"cc-by-nc","Carmelo López Abad",853720],[1,482,760,500,333,"cc-by-nc","Erland Refling Nielsen",32944450]]},"graphium-policenes":{"t":[0,12,2],"p":[[1,982,760,500,333,"cc-by-nc","Gavin Hazell",242156448],[1,0,1140,500,375,"cc-by-nc","Andrew Kruger",571797278]]},"graphium-porthaon":{"t":[0,13,2],"p":[[1,500,1140,500,349,"cc-by-nc","brianrode",580250528],[1,1000,1140,500,337,"cc-by-nc","Bart Wursten",80979919]]},"catopsilia-florella":{"t":[1,0,4],"p":[[1,0,1520,401,380,"cc-by-nc","Nico Vromant",341765748],[1,401,1520,500,360,"cc-by","Jacobus Retief",214632073],[1,901,1520,409,380,"cc-by-nc","Chrissie Fourie",16091547]]},"colias-electo":{"t":[1,1,4],"p":[[1,0,1900,500,335,"cc-by-nc","Bart Wursten",157340854],[1,500,1900,410,380,"cc-by-sa","Tony Rebelo",106776350]]},"eurema-brigitta":{"t":[1,2,4],"p":[[2,0,0,500,333,"cc-by-nc","Heinrich Human",609907995],[2,500,0,500,325,"cc-by-nc","tjeerd",30055865]]},"eurema-desjardinsii":{"t":[1,3,4],"p":[[2,1000,0,432,380,"cc-by-nc","Paolo Candotti",492604659],[2,0,380,500,333,"cc-by-nc","Martin Grimm",1022096]]},"terias-hecabe":{"t":[1,4,4],"p":[[2,500,380,500,375,"cc-by-nc","Cheongweei Gan",20607110],[2,1000,380,500,333,"cc-by-nc","timmcclurg",465894565]],"n":"Eurema hecabe"},"colotis-agoye":{"t":[1,5,4],"p":[[2,0,760,397,380,"cc-by-nc","Fanie",540140388],[2,397,760,345,380,"cc-by-nc","riana60",15809421],[2,742,760,500,332,"cc-by-nc-sa","Smithsonian Institution, National Museum of Natural History, Department of Entomology",5525362]],"n":"Teracolus agoye"},"colotis-amata":{"t":[1,6,4],"p":[[2,0,1140,372,380,"cc-by-nc","ugqira52-",610942950],[2,372,1140,500,375,"cc-by-nc","Andrew Kruger",591926309],[2,872,1140,500,345,"cc-by-nc","tjeerd",41229860]],"n":"Colotis calais"},"colotis-antevippe":{"t":[1,7,4],"p":[[2,0,1520,500,375,"cc-by-nc","James Steamer",3846633],[2,500,1520,500,375,"cc-by","Sunčana Bradley",234107110],[2,1000,1520,500,367,"cc-by-nc","Vaughan Jessnitz",89010245]]},"colotis-auxo":{"t":[1,8,4],"p":[[2,0,1900,500,333,"cc-by","Karen Eichholz",363599010],[2,500,1900,453,380,"cc-by-nc","James Kuria NDUNG’U",346572098],[2,953,1900,500,333,"cc-by-nc","Audrey Whitlock",348686275]]},"colotis-celimene":{"t":[1,9,4],"p":[[2,0,2280,481,380,"cc-by-nc","Nico Vromant",146303679],[2,481,2280,500,375,"cc-by-nc","william van Niekerk",632141676],[2,981,2280,452,380,"cc-by-nc","Nico Vromant",144364709]]},"colotis-danae":{"t":[1,10,4],"p":[[3,0,0,500,333,"cc-by-nc","marshallm7",755797084],[3,500,0,434,380,"cc-by-nc","JUDY Troskie",605572190],[3,934,0,500,357,"cc-by","Dr. Alexey Yakovlev",680245776]],"n":"Colotis annae"},"colotis-eris":{"t":[1,11,4],"p":[[3,0,380,500,301,"cc-by-nc","Ryan Tippett",538461899],[3,500,380,414,380,"cc-by","Robert Taylor",74262753]],"n":"Teracolus eris"},"colotis-erone":{"t":[1,12,4],"p":[[3,914,380,362,380,"cc-by-sa","Brian du Preez",15366351],[3,0,760,420,380,"cc-by-nc","timmcclurg",251423241],[3,420,760,461,380,"cc-by-nc","Mary Ellen Lindsay",256079018]]},"colotis-euippe":{"t":[1,13,4],"p":[[3,881,760,385,380,"cc-by-sa","Ton Rulkens",25933],[3,0,1140,500,375,"cc-by-nc","Doug Taron",595600381]]},"colotis-evagore":{"t":[1,14,4],"p":[[3,500,1140,500,375,"cc0","Simon Oliver",72274699],[3,1000,1140,500,327,"cc-by-nc","Sharon Louw",279809300]]},"colotis-evenina":{"t":[1,15,4],"p":[[3,0,1520,354,380,"cc-by","desertnaturalist",482490294],[3,354,1520,441,380,"cc-by-nc","Ian Smith",409744807],[3,795,1520,500,368,"cc-by-nc","Corné Rautenbach",531255328]]},"colotis-ione":{"t":[1,16,4],"p":[[3,0,1900,500,375,"cc-by-nc","rguinness",35574347],[3,500,1900,412,380,"cc-by","Robert Taylor",538365455]]},"colotis-pallene":{"t":[1,17,4],"p":[[3,912,1900,500,364,"cc-by-nc","Vaughan Jessnitz",89015715],[3,0,2280,500,375,"cc-by-nc","steveball",258083611]]},"colotis-regina":{"t":[1,18,4],"p":[[4,0,0,366,380,"cc-by","Robert Taylor",74263212],[4,366,0,500,308,"cc-by-nc","tjeerd",5687462]]},"colotis-subfasciatus":{"t":[1,19,4],"p":[[4,866,0,285,380,"cc-by-nc","Athol Ferguson",395241751],[4,0,380,500,333,"cc-by-nc","Angus Burns",431468470],[4,500,380,366,380,"cc-by-nc","riana60",15547996]],"n":"Teracolus subfasciatus"},"colotis-vesta":{"t":[1,20,4],"p":[[4,866,380,500,375,"cc-by-nc-sa","DGERobertson",1025475],[4,0,760,402,380,"cc-by-nc","brianrode",603278609]]},"eronia-cleodora":{"t":[1,21,4],"p":[[4,402,760,350,380,"cc-by-nc","Peter Small",452417421],[4,752,760,382,380,"cc-by-nc","Peter Small",451751329]]},"eronia-leda":{"t":[1,22,4],"p":[[4,0,1140,485,380,"cc-by-nc","timmcclurg",260114653],[4,485,1140,500,375,"cc-by-nc","Richard Johnstone",265547899]],"n":"Afrodryas leda"},"nepheronia-argia":{"t":[1,23,4],"p":[[4,985,1140,500,281,"cc-by-nc","William Maliepaard",538482516],[4,0,1520,285,380,"cc-by-nc","redshift3",303081570],[4,285,1520,385,380,"cc-by-nc","william van Niekerk",22284977]]},"nepheronia-buquetii":{"t":[1,24,4],"p":[[4,670,1520,500,333,"cc-by-nc","Marie Delport",420077078],[4,0,1900,500,333,"cc-by-nc","Marie Delport",324870327]]},"nepheronia-thalassina":{"t":[1,25,4],"p":[[4,500,1900,449,380,"cc-by-nc","Shanré Scheepers",700109271],[4,949,1900,500,333,"cc-by-nc","Niall Perrins",599216194],[4,0,2280,397,380,"cc-by-nc","brianrode",490156157]]},"appias-epaphia":{"t":[1,26,4],"p":[[5,0,0,500,333,"cc-by-nc","Martin Grimm",906042],[5,500,0,342,380,"cc-by-nc","simonescrase",628845385],[5,842,0,500,357,"cc-by-nc","Malcolm Douglas",342714303]]},"appias-sabina":{"t":[1,27,4],"p":[[5,0,380,500,333,"cc-by-nc","Paolo Candotti",417368807],[5,500,380,500,374,"cc-by","116916927065934112165",1440599]]},"belenois-aurota":{"t":[1,28,4],"p":[[5,1000,380,500,346,"cc-by-nc","binub",42781447],[5,0,760,425,380,"cc-by-nc","selwynq",19673922]]},"belenois-creona":{"t":[1,29,4],"p":[[5,425,760,500,333,"cc-by-nc","Marie Delport",169376092],[5,925,760,500,333,"cc-by-nc","Marie Delport",169375946]]},"belenois-gidica":{"t":[1,30,4],"p":[[5,0,1140,500,333,"cc-by-nc","Marie Delport",283327205],[5,500,1140,377,380,"cc-by-sa","Ton Rulkens",874043]],"n":"Pseudanaphaeis gidica"},"belenois-thysa":{"t":[1,31,4],"p":[[5,877,1140,414,380,"cc-by-nc","Lyn Stewart",492707681],[5,0,1520,358,380,"cc-by-nc","Mary Ellen Lindsay",420315834]]},"belenois-zochalia":{"t":[1,32,4],"p":[[5,358,1520,500,333,"cc-by-nc","Marie Delport",176691049],[5,858,1520,500,377,"cc-by-nc","Lian",1888486],[5,0,1900,329,380,"cc-by-nc","Marie Delport",107190692]]},"dixeia-charina":{"t":[1,33,4],"p":[[5,329,1900,500,338,"cc-by-nc","Corné Rautenbach",476754110],[5,829,1900,500,374,"cc-by-nc","Corné Rautenbach",476753786]]},"dixeia-doxo":{"t":[1,34,4],"p":[[6,0,0,494,380,"cc-by-nc","Corné Rautenbach",350887360],[6,494,0,500,371,"cc-by-nc","Corrie du Toit",304471615],[6,994,0,500,332,"cc-by-nc-sa","Smithsonian Institution, National Museum of Natural History, Department of Entomology",1160006]]},"dixeia-pigea":{"t":[1,35,4],"p":[[6,0,380,366,380,"cc-by-nc","Mary Ellen Lindsay",260570990],[6,366,380,500,367,"cc-by-nc","Corné Rautenbach",455699268]]},"dixeia-spilleri":{"t":[1,36,4],"p":[[6,866,380,500,333,"cc-by-nc","Heinrich Human",695239487],[6,0,760,500,331,"cc-by-nc","tjeerd",14167380]]},"leptosia-alcesta":{"t":[1,37,4],"p":[[6,500,760,500,341,"cc-by","Wynand Uys",78936650],[6,1000,760,386,380,"cc-by-nc","magdastlucia",19978678]]},"mylothris-agathina":{"t":[1,38,4],"p":[[6,0,1140,253,380,"cc-by-nc","Martin Grimm",839227],[6,253,1140,285,380,"cc-by-nc","Christian Deschodt",55220276]]},"mylothris-rueppellii":{"t":[1,39,4],"p":[[6,538,1140,455,380,"cc-by-nc","Daan Prinsloo",487189748],[6,993,1140,290,380,"cc-by-nc","Richard Gill",64111797]]},"mylothris-trimenia":{"t":[1,40,4],"p":[[6,0,1520,500,333,"cc-by-nc","Karen Puchert",759160918],[6,500,1520,330,380,"cc-by-nc","lizziejean",485897524]]},"pinacopteryx-eriphia":{"t":[1,41,4],"p":[[6,830,1520,482,380,"cc-by-nc","Graeme White",637626],[6,0,1900,500,375,"cc-by-nc","DianLindeque12",460114946]]},"pontia-helice":{"t":[1,42,4],"p":[[7,0,0,500,375,"cc-by","Markus",171359],[7,500,0,500,379,"cc-by-nc","selwynq",19673924]]},"danaus-chrysippus":{"t":[2,0,11],"p":[[7,1000,0,285,380,"cc-by-nc","wadesworld19",186621134],[7,0,380,500,375,"cc-by-nc","Pavel Vojtek",58977135]]},"amauris-albimaculata":{"t":[2,1,11],"p":[[7,500,380,462,380,"cc0","Jean-Paul Boerekamps",199925499],[7,962,380,500,375,"cc-by-nc","Peter Vos",22066201]]},"amauris-echeria":{"t":[2,2,11],"p":[[7,0,760,500,375,"cc-by-nc","Peter Vos",17879843],[7,500,760,500,366,"cc-by-nc","magdastlucia",15597426]]},"amauris-niavius":{"t":[2,3,11],"p":[[7,1000,760,500,375,"cc0","Innes Buchner",763886533],[7,0,1140,261,380,"cc-by-nc","magdastlucia",279354259]]},"amauris-ochlea":{"t":[2,4,11],"p":[[7,261,1140,500,333,"cc-by-nc","Niall Perrins",599765099],[7,761,1140,469,380,"cc-by-nc","Peter Vos",15875425]]},"acraea-acara":{"t":[2,5,11],"p":[[7,0,1520,500,333,"cc-by-nc","Martin Grimm",996205],[7,500,1520,500,375,"cc-by-nc","Doug Taron",596239661]],"n":"Tildia acara"},"acraea-acrita":{"t":[2,6,11],"p":[[7,1000,1520,500,281,"cc-by-nc","William Maliepaard",772312332],[7,0,1900,500,281,"cc-by-nc","William Maliepaard",607924717]],"n":"Rubraea acrita"},"acraea-aganice":{"t":[2,7,11],"p":[[8,0,0,500,375,"cc-by-nc","Peter Vos",17769132],[8,500,0,500,333,"cc-by-nc","Martin Grimm",925734],[8,1000,0,285,380,"cc-by-nc","lemon8",561352434]],"n":"Bematistes aganice"},"acraea-aglaonice":{"t":[2,8,11],"p":[[8,0,380,500,334,"cc-by-nc-sa","Bart  Wursten",792827],[8,500,380,500,372,"cc-by-nc","diego_pitzalis",577675320],[8,1000,380,500,366,"cc-by-nc","Juan van den Heever",119131411]],"n":"Stephenia aglaonice"},"acraea-anemosa":{"t":[2,9,11],"p":[[8,0,760,497,380,"cc-by-nc","Malcolm Douglas",468438252],[8,497,760,500,333,"cc-by-nc","sokkie",230295699]],"n":"Tildia anemosa"},"acraea-axina":{"t":[2,10,11],"p":[[8,997,760,500,333,"cc-by-nc","Conrad",766625034],[8,0,1140,500,375,"cc-by-nc","John Wilkinson",576270494],[8,500,1140,500,375,"cc0","Andrew Deacon",15969534]],"n":"Stephenia axina"},"acraea-boopis":{"t":[2,11,11],"p":[[8,1000,1140,500,326,"cc-by-nc","Vaughan Jessnitz",761598169],[8,0,1520,500,306,"cc-by-nc","Vaughan Jessnitz",761598171],[8,500,1520,500,328,"cc-by-nc","Juan van den Heever",119131766]]},"acraea-caldarena":{"t":[2,12,11],"p":[[8,1000,1520,500,379,"cc-by","Markus",158029],[8,0,1900,500,377,"cc-by-nc","brianrode",532305874]],"n":"Stephenia caldarena"},"acraea-horta":{"t":[2,13,11],"p":[[8,500,1900,500,376,"cc-by-nc","Colin Ralston",15457916],[8,1000,1900,402,380,"cc-by-nc","Colin Ralston",53378155]]},"acraea-machequena":{"t":[2,14,11],"p":[[8,0,2280,500,334,"cc-by-nc","Bart Wursten",72073378],[8,500,2280,451,380,"cc-by-nc","Corné Rautenbach",293265190]]},"acraea-natalica":{"t":[2,15,11],"p":[[9,0,0,500,333,"cc-by-nc","graham_g",257282145],[9,500,0,214,380,"cc-by-nc","dp_green",357009526]],"n":"Stephenia natalica"},"acraea-neobule":{"t":[2,16,11],"p":[[9,714,0,500,340,"cc-by-nc","brianrode",634135783],[9,0,380,500,368,"cc-by-nc","Alexander Sena Kodjokuma",76333219]]},"acraea-nohara":{"t":[2,17,11],"p":[[9,500,380,500,379,"cc-by-nc","Corné Rautenbach",470063597],[9,1000,380,500,347,"cc-by-nc","Vincent Egan",461374576]],"n":"Rubraea nohara"},"acraea-oncaea":{"t":[2,18,11],"p":[[9,0,760,500,314,"cc-by-nc","magdastlucia",79176808],[9,500,760,380,380,"cc-by-nc","Rachel",259644136]],"n":"Stephenia oncaea"},"acraea-petraea":{"t":[2,19,11],"p":[[9,880,760,500,317,"cc-by","Sunčana Bradley",145296611],[9,0,1140,214,380,"cc-by-sa","Suvarna Parbhoo Mohan",124581538],[9,214,1140,226,380,"cc-by-nc","magdastlucia",72126117]],"n":"Rubraea petraea"},"acraea-rabbaiae":{"t":[2,20,11],"p":[[9,440,1140,397,380,"cc-by-nc","Jan",12468807]],"n":"Tildia rabbaiae"},"acraea-satis":{"t":[2,21,11],"p":[[9,837,1140,500,281,"cc-by-nc","Mwangi wa Gitau",57769106],[9,0,1520,380,380,"cc-by-nc","Tobias Seifert",262695203]]},"acraea-stenobea":{"t":[2,22,11],"p":[[9,380,1520,446,380,"cc-by-nc","Fanie",540141305],[9,826,1520,500,378,"cc-by-nc","Fanie",540141634]],"n":"Stephenia stenobea"},"acraea-violarum":{"t":[2,23,11],"p":[[10,0,0,500,356,"cc-by-sa","Brian du Preez",15780554],[10,500,0,500,333,"cc-by-nc","Sharon Louw",618422039]],"n":"Rubraea violarum"},"telchinia-alalonga":{"t":[2,24,11],"p":[[10,1000,0,500,333,"cc-by-nc","rick_franks",590474526],[10,0,380,500,337,"cc-by-nc","Pieter Kotze",339857088]]},"telchinia-anacreon":{"t":[2,25,11],"p":[[10,500,380,500,375,"cc-by-nc","Siegwalt U Küsel",107984131],[10,1000,380,379,380,"cc-by","Benjamin Fredlund",760731097]]},"telchinia-cabira":{"t":[2,26,11],"p":[[10,0,760,373,380,"cc-by-nc","Peter Vos",16096019],[10,373,760,292,380,"cc-by-nc","Elaine Bester",153473442]]},"telchinia-cerasa":{"t":[2,27,11],"p":[[10,665,760,500,333,"cc-by-nc","graham_g",257281624],[10,0,1140,500,375,"cc-by-nc","Richard Johnstone",303867277]],"n":"Rubraea cerasa"},"telchinia-encedon":{"t":[2,28,11],"p":[[10,500,1140,474,380,"cc-by","Sunčana Bradley",39284797],[10,974,1140,408,380,"cc-by-nc","timmcclurg",274005078],[10,0,1520,339,380,"cc-by-nc","Peter Vos",16096496]]},"telchinia-esebria":{"t":[2,29,11],"p":[[10,339,1520,500,306,"cc-by-nc","timmcclurg",254821150],[10,839,1520,500,315,"cc-by","Alan Manson",114717095],[10,0,1900,500,375,"cc-by","Mahomed Desai",71298351]]},"telchinia-igola":{"t":[2,30,11],"p":[[10,500,1900,477,380,"cc-by-nc","magdastlucia",59618154],[10,977,1900,500,291,"cc-by-nc","Peter Small",456071062],[10,0,2280,285,380,"cc-by-sa","Dylan Leonard",495096136]]},"telchinia-obeira":{"t":[2,31,11],"p":[[11,0,0,285,380,"cc-by-nc","Rotondwa Sithagu",352240920],[11,285,0,500,359,"cc-by-nc","Lourens Erasmus",606584596]],"n":"Telchinia burni"},"telchinia-rahira":{"t":[2,32,11],"p":[[11,785,0,500,333,"cc-by-nc","jean hirons",354163962],[11,0,380,474,380,"cc-by-nc","Fanie",750472241]]},"telchinia-serena":{"t":[2,33,11],"p":[[11,474,380,500,355,"cc-by","Sunčana Bradley",275142002],[11,974,380,500,354,"cc-by","Wynand Uys",15282121]]},"lachnoptera-ayresii":{"t":[2,34,11],"p":[[11,0,760,500,362,"cc-by","2014 Simon J. Tonge",873638],[11,500,760,500,333,"cc-by-nc","sandilombard",767540843]]},"pardopsis-punctatissima":{"t":[2,35,11],"p":[[11,1000,760,480,380,"cc-by","desertnaturalist",464147168],[11,0,1140,500,333,"cc-by-nc","petersmithassagay",333352410]]},"phalanta-eurytis":{"t":[2,36,11],"p":[[11,500,1140,500,375,"cc-by-nc-sa","David Bygott",25771],[11,1000,1140,474,380,"cc-by","Sunčana Bradley",296791731]]},"phalanta-phalantha":{"t":[2,37,11],"p":[[11,0,1520,500,358,"cc-by-sa","Atanu Bose Photography",220946844],[11,500,1520,380,380,"cc-by-nc","Gareth Yearsley",65477200]]},"charaxes-achaemenes":{"t":[2,38,11],"p":[[11,880,1520,490,380,"cc-by-nc","Corné Rautenbach",257470153],[11,0,1900,253,380,"cc-by-nc","felicitygrundlingh",669164775]],"n":"Eriboea achaemenes"},"charaxes-brutus":{"t":[2,39,11],"p":[[12,0,0,500,333,"cc-by-nc","sandilombard",656694124],[12,500,0,380,380,"cc-by","Sunčana Bradley",47016540]]},"charaxes-candiope":{"t":[2,40,11],"p":[[12,880,0,500,333,"cc-by-nc","sokkie",230600984],[12,0,380,500,333,"cc-by-nc","Heinrich Human",296371452]]},"charaxes-castor":{"t":[2,41,11],"p":[[12,500,380,176,380,"cc-by-nc","m1ikayla",625372728],[12,676,380,500,333,"cc-by-nc","Martin Grimm",18764249]]},"charaxes-cithaeron":{"t":[2,42,11],"p":[[12,0,760,479,380,"cc-by-nc","Daryl de Beer",109481668],[12,479,760,500,375,"cc-by-nc","petersmithassagay",278647619],[12,979,760,495,380,"cc-by-nc","Daryl de Beer",109481682]]},"charaxes-druceanus":{"t":[2,43,11],"p":[[12,0,1140,500,347,"cc-by-nc","Claude Leroy",750899385],[12,500,1140,500,379,"cc-by-nc","Corné Rautenbach",471543784]]},"charaxes-etesipe":{"t":[2,44,11],"p":[[12,1000,1140,500,310,"cc-by-nc","Lourens Erasmus",159596233],[12,0,1520,500,281,"cc-by-nc","ADOLPH DAKALO MAD",602741026],[12,500,1520,500,375,"cc-by-nc","Thomas Desloges",34431831]],"n":"Eriboea etesipe"},"charaxes-ethalion":{"t":[2,45,11],"p":[[12,1000,1520,500,376,"cc-by-nc","rguinness",553229241],[12,0,1900,285,380,"cc-by-nc","Ricky Taylor",97755013],[12,285,1900,455,380,"cc-by-nc","Lourens Erasmus",159572518]],"n":"Eriboea ethalion"},"charaxes-jahlusa":{"t":[2,46,11],"p":[[12,740,1900,500,309,"cc-by-nc","Marion Maclean",732906399],[12,0,2280,380,380,"cc-by","i_c_riddell",772989]],"n":"Eriboea jahlusa"},"charaxes-jasius":{"t":[2,47,11],"p":[[13,0,0,460,380,"cc-by-nc","Lourens Erasmus",469598509],[13,460,0,500,375,"cc-by-nc","steveball",38343436]],"n":"Charaxes saturnus"},"charaxes-karkloof":{"t":[2,48,11],"p":[[13,960,0,500,375,"cc-by-nc","steveball",190275123],[13,0,380,500,333,"cc-by-nc","andregeelhoed",115439075]],"n":"Eriboea karkloof"},"charaxes-phaeus":{"t":[2,49,11],"p":[[13,500,380,285,380,"cc-by-nc","steveball",270086729],[13,785,380,430,380,"cc-by","desertnaturalist",484250797],[13,0,760,372,380,"cc-by-nc","Hlanhla Alweet Hlungwani",606382171]],"n":"Eriboea phaeus"},"charaxes-protoclea":{"t":[2,50,11],"p":[[13,372,760,500,375,"cc-by-nc","gpylades",534334677],[13,872,760,500,335,"cc-by-nc","Bart Wursten",71943484],[13,0,1140,500,376,"cc-by-nc","rguinness",230677671]]},"charaxes-vansoni":{"t":[2,51,11],"p":[[13,500,1140,462,380,"cc-by-nc","Vaughan Jessnitz",89016454],[13,962,1140,500,357,"cc0","Kelly Abram",359502079]],"n":"Eriboea vansoni"},"charaxes-varanes":{"t":[2,52,11],"p":[[13,0,1520,380,380,"cc-by","Henry de Lange",44788894],[13,380,1520,500,340,"cc-by-nc","Sally Adam",546295131]]},"charaxes-violetta":{"t":[2,53,11],"p":[[13,880,1520,338,380,"cc-by-nc","Joy Le Roux",625958804],[13,1218,1520,334,380,"cc-by-nc","Joy Le Roux",625958694],[13,0,1900,500,333,"cc-by-nc","dmblokz",700796014]]},"charaxes-xiphares":{"t":[2,54,11],"p":[[13,500,1900,372,380,"cc-by-nc","Colin Ralston",15826411],[13,872,1900,500,333,"cc-by-nc","Regard",114419497]]},"charaxes-zoolina":{"t":[2,55,11],"p":[[14,0,0,476,380,"cc-by","Markus",151999],[14,476,0,354,380,"cc-by-sa","Mark Liptrot",240740177]],"n":"Polyura zoolina"},"euxanthe-wakefieldi":{"t":[2,56,11],"p":[[14,830,0,475,380,"cc-by","Sunčana Bradley",155077294],[14,0,380,500,368,"cc-by-nc","simonescrase",628844753]]},"catacroptera-cloanthe":{"t":[2,57,11],"p":[[14,500,380,256,380,"cc-by-nc","Clinton Rautenbach",19202548],[14,756,380,500,375,"cc-by-nc","Liam Botha",424029980]]},"hypolimnas-anthedon":{"t":[2,58,11],"p":[[14,0,760,500,357,"cc-by","Sunčana Bradley",496782658],[14,500,760,380,380,"cc-by","Sunčana Bradley",18617660],[14,880,760,422,380,"cc-by","Henry de Lange",18216840]]},"hypolimnas-deceptor":{"t":[2,59,11],"p":[[14,0,1140,500,375,"cc-by-nc","Tomas Chipiri Buruwate",294745103],[14,500,1140,331,380,"cc-by-nc","Davide",322869581]]},"hypolimnas-misippus":{"t":[2,60,11],"p":[[14,831,1140,379,380,"cc-by","Christiaan Viljoen",65875840],[14,0,1520,486,380,"cc-by-nc","Peter Vos",16073376],[14,486,1520,500,334,"cc-by-nc","Aniruddha Singhamahapatra",87860021]]},"junonia-hierta":{"t":[2,61,11],"p":[[14,986,1520,445,380,"cc0","lovelymon lamin",98614460],[14,0,1900,500,375,"cc-by-nc","fayne",42493283]]},"junonia-natalica":{"t":[2,62,11],"p":[[14,500,1900,500,375,"cc-by-nc","David Bygott",171353525],[14,1000,1900,301,241,"cc-by-nc","gloriamarkiewicz",354050503]]},"junonia-oenone":{"t":[2,63,11],"p":[[15,0,0,500,357,"cc-by","Sunčana Bradley",59415865],[15,500,0,285,380,"cc-by","Sunčana Bradley",11874934]]},"junonia-orithya":{"t":[2,64,11],"p":[[15,785,0,415,380,"cc-by-nc","Les Day",34167313],[15,0,380,500,326,"cc-by-nc","tjeerd",60476859]]},"junonia-terea":{"t":[2,65,11],"p":[[15,500,380,285,380,"cc-by-nc","Marilynnaomi",255877634],[15,785,380,500,375,"cc-by-nc","Richard Johnstone",433953932]],"n":"Junonia elgiva"},"junonia-tugela":{"t":[2,66,11],"p":[[15,0,760,495,380,"cc-by-nc","qgrobler",638498844],[15,495,760,500,357,"cc-by-nc","shirdipam",50387510]],"n":"Precis tugela"},"precis-antilope":{"t":[2,67,11],"p":[[15,995,760,435,380,"cc-by-nc","Nico Vromant",185775582],[15,0,1140,500,333,"cc-by-nc","Gregg Darling",294295058],[15,500,1140,393,380,"cc-by-nc","Dawn Cory Toussaint",753653523]]},"precis-archesia":{"t":[2,68,11],"p":[[15,893,1140,500,334,"cc-by-nc","Martina Hölzl, Littlewood Wildlife Photography",68851067],[15,0,1520,500,333,"cc-by-nc","Marie Delport",344949671],[15,500,1520,500,377,"cc-by-nc","Colin Ralston",15605202]]},"precis-ceryne":{"t":[2,69,11],"p":[[15,1000,1520,500,375,"cc-by-nc","Jakob Fahr",616052],[15,0,1900,409,380,"cc-by-nc","maritzasouthafrica",235318827]]},"precis-octavia":{"t":[2,70,11],"p":[[15,409,1900,462,380,"cc-by-nc","Paolo Candotti",68770837],[15,871,1900,500,364,"cc-by-nc","maritzasouthafrica",58991296]]},"salamis-anacardii":{"t":[2,71,11],"p":[[16,0,0,456,380,"cc-by-nc","Daan Prinsloo",472011862],[16,456,0,500,359,"cc-by","Wynand Uys",15350797]],"n":"Protogoniomorpha nebulosa"},"salamis-parhassus":{"t":[2,72,11],"p":[[16,956,0,500,375,"cc-by-nc","Stefaneakame",169714505],[16,0,380,379,380,"cc-by","Sameer Shaik",312368245]],"n":"Protogoniomorpha parhassus"},"antanartia-hippomene":{"t":[2,73,11],"p":[[16,379,380,500,375,"cc-by-nc","Ken Pinchuck",231872307],[16,879,380,497,380,"cc-by","Robert Taylor",15546466]],"n":"Vanessa hippomene"},"antanartia-schaeneia":{"t":[2,74,11],"p":[[16,0,760,285,380,"cc-by-nc","Jeffrey H. Skevington",6360398],[16,285,760,381,380,"cc-by-nc","Craig Peter",516499062]]},"vanessa-cardui":{"t":[2,75,11],"p":[[16,666,760,500,362,"cc-by-nc","roy pilcher",9506438],[16,0,1140,500,376,"cc-by-nc","Corrie du Toit",194302331]]},"byblia-anvatara":{"t":[2,76,11],"p":[[16,500,1140,500,375,"cc-by-nc","Gigi Laidler",567347309],[16,1000,1140,500,268,"cc-by-nc","gbmalawi",389039188]]},"byblia-ilithyia":{"t":[2,77,11],"p":[[16,0,1520,500,333,"cc-by-nc","Andre Harmse",176610932],[16,500,1520,500,333,"cc-by-nc","Andre Harmse",176610937]]},"eurytela-dryope":{"t":[2,78,11],"p":[[16,1000,1520,474,380,"cc-by","Sunčana Bradley",123024784],[16,0,1900,334,380,"cc-by-nc","tantjie",664537690]]},"eurytela-hiarbas":{"t":[2,79,11],"p":[[17,0,0,500,317,"cc-by-nc","Martina Hölzl, Littlewood Wildlife Photography",15815302],[17,500,0,200,380,"cc-by-nc","Marilynnaomi",397835282]]},"sevenia-boisduvali":{"t":[2,80,11],"p":[[17,700,0,500,333,"cc-by-nc","sokkie",347489603],[17,0,380,500,375,"cc-by-nc","Stefaneakame",283100308]]},"sevenia-moranti":{"t":[2,81,11],"p":[[17,500,380,500,328,"cc-by-nc","Richard Johnstone",304127367],[17,1000,380,449,380,"cc-by-nc","brianrode",397636591]],"n":"Sevenia morantii"},"sevenia-natalensis":{"t":[2,82,11],"p":[[17,0,760,380,380,"cc-by","Sunčana Bradley",12395253],[17,380,760,358,380,"cc-by","desertnaturalist",484254546]]},"sevenia-rosa":{"t":[2,83,11],"p":[[17,738,760,500,375,"cc0","Andrew Deacon",15593645],[17,0,1140,500,375,"cc-by-nc","william van Niekerk",113558656]]},"cymothoe-alcimeda":{"t":[2,84,11],"p":[[17,500,1140,500,360,"cc-by-nc","ugqira52-",610951967],[17,1000,1140,500,376,"cc-by-nc","lofford",259164549],[17,0,1520,500,375,"cc-by-nc","Doug Taron",592339840]]},"cymothoe-coranus":{"t":[2,85,11],"p":[[17,500,1520,500,333,"cc-by-nc","Martin Grimm",9217873],[17,1000,1520,359,380,"cc-by","desertnaturalist",475334223]]},"euphaedra-neophron":{"t":[2,86,11],"p":[[17,0,1900,500,360,"cc-by-nc","Ryan Tippett",534770956],[17,500,1900,500,333,"cc-by-nc","Martin Grimm",833874]]},"euryphura-achlys":{"t":[2,87,11],"p":[[18,0,0,500,333,"cc-by-nc","sandilombard",774232865],[18,500,0,500,333,"cc-by-nc","Richard Boon",490067183]]},"hamanumida-daedalus":{"t":[2,88,11],"p":[[18,1000,0,500,375,"cc-by","Stefan Wolmarans",462188167],[18,0,380,344,380,"cc-by-nc","magdastlucia",452730546]]},"neptis-goochi":{"t":[2,89,11],"p":[[18,344,380,500,355,"cc-by-nc","Richard Johnstone",310444656],[18,844,380,500,325,"cc-by-nc","Sharon Louw",385061721]],"n":"Neptis goochii"},"neptis-jordani":{"t":[2,90,11],"p":[[18,0,760,383,380,"cc-by-nc","Richard Johnstone",307311044],[18,383,760,500,366,"cc-by-nc","Richard Johnstone",305487353]]},"neptis-kiriakoffi":{"t":[2,91,11],"p":[[18,883,760,500,296,"cc-by-nc","Hans Böckler",83913158],[18,0,1140,425,380,"cc-by-nc","Nico Vromant",118499174]]},"neptis-laeta":{"t":[2,92,11],"p":[[18,425,1140,500,333,"cc-by-nc","Martin Grimm",874337],[18,925,1140,500,333,"cc-by-nc","Paolo Candotti",359557772]]},"neptis-saclava":{"t":[2,93,11],"p":[[18,0,1520,380,380,"cc-by-nc","Monique",356952668],[18,380,1520,449,380,"cc-by-nc","timmcclurg",345646688]]},"pseudacraea-boisduvalii":{"t":[2,94,11],"p":[[18,829,1520,417,380,"cc-by-nc","Corné Rautenbach",256093754],[18,0,1900,347,380,"cc-by-sa","Andrew Hankey",15131424]]},"pseudacraea-eurytus":{"t":[2,95,11],"p":[[19,0,0,500,333,"cc-by-nc","Sharon Louw",601549828],[19,500,0,500,333,"cc-by-nc","mlanguy",116065063],[19,1000,0,368,380,"cc-by","desertnaturalist",475124188]]},"pseudacraea-lucretia":{"t":[2,96,11],"p":[[19,0,380,500,288,"cc-by-nc","magdastlucia",241721249],[19,500,380,500,294,"cc-by-nc","magdastlucia",241721237],[19,1000,380,500,375,"cc-by-nc","Tivan Kotze",353503489]]},"libythea-labdaca":{"t":[2,97,11],"p":[[19,0,760,304,380,"cc-by-nc","murraykeeton",620789175],[19,304,760,500,333,"cc-by-nc","Charley Hesse",91785430]],"n":"Libythea laius"},"aeropetes-tulbaghia":{"t":[2,98,11],"p":[[19,804,760,500,333,"cc-by-nc","Andrew Stephen Morton",65593572],[19,0,1140,500,378,"cc-by-sa","Brian du Preez",15404571]]},"bicyclus-anynana":{"t":[2,99,11],"p":[[19,500,1140,474,380,"cc-by-nc","copper",14512826],[19,974,1140,379,380,"cc-by","Robert Taylor",15590814]]},"bicyclus-ena":{"t":[2,100,11],"p":[[19,0,1520,500,375,"cc-by","Seth Musker",37820285],[19,500,1520,374,380,"cc-by-nc","Vincent Egan",638959323],[19,874,1520,500,375,"cc-by-nc","Joseph Heymans",604708301]]},"bicyclus-safitza":{"t":[2,101,11],"p":[[19,0,1900,500,375,"cc-by-nc-sa","kibuyu",637872],[19,500,1900,500,333,"cc-by-nc","Gavin Hazell",194697621],[19,1000,1900,500,375,"cc-by-nc","Felix Riegel",465724028]]},"cassionympha-cassius":{"t":[2,102,11],"p":[[19,0,2280,500,376,"cc-by-nc","Colin Ralston",19204204],[19,500,2280,500,375,"cc-by-nc","Felix Riegel",467174410]]},"coenyra-aurantiaca":{"t":[2,103,11],"p":[[20,0,0,253,380,"cc-by-nc","graham_g",474120859],[20,253,0,466,380,"cc-by-nc","Corné Rautenbach",246585622]]},"coenyra-hebe":{"t":[2,104,11],"p":[[20,719,0,463,380,"cc-by-nc","Richard Johnstone",306545097],[20,0,380,500,375,"cc-by-nc","Richard Johnstone",669686685],[20,500,380,474,380,"cc-by-nc","Richard Johnstone",254356771]]},"dira-oxylus":{"t":[2,105,11],"p":[[20,974,380,500,376,"cc-by-nc","Gigi Laidler",111524116],[20,0,760,471,380,"cc-by","Sunčana Bradley",467292178]]},"gnophodes-betsimena":{"t":[2,106,11],"p":[[20,471,760,401,380,"cc-by-nc","Ian Smith",603982315],[20,872,760,380,380,"cc-by-nc","riana60",15586195]],"n":"Gnophodes diversa"},"heteropsis-perspicua":{"t":[2,107,11],"p":[[20,0,1140,431,380,"cc-by-nc","diego_pitzalis",685949450],[20,431,1140,414,380,"cc-by-sa","Andrew Hankey",15114241]],"n":"Brakefieldia perspicua"},"melanitis-leda":{"t":[2,108,11],"p":[[20,845,1140,391,380,"cc-by-nc","Peter Vos",12356134],[20,0,1520,500,333,"cc-by","Ramesh Shenai",80790335],[20,500,1520,469,380,"cc-by-nc","Corné Rautenbach",341102447]]},"neita-neita":{"t":[2,109,11],"p":[[20,969,1520,500,333,"cc-by-nc","Lourens Erasmus",340297912],[20,0,1900,500,332,"cc-by-nc","Norbert Hahn",753683905]]},"paralethe-dendrophilus":{"t":[2,110,11],"p":[[20,500,1900,462,380,"cc-by-nc","ruthie_mac",650597425],[20,962,1900,500,333,"cc-by-nc","Andre Harmse",184524675],[20,0,2280,443,380,"cc0","galpinmd",478926281]]},"paternympha-narycia":{"t":[2,111,11],"p":[[21,0,0,500,334,"cc-by-nc","Grant Egen",260017821],[21,500,0,500,375,"cc-by-sa","Andrew Hankey",13667987]]},"physcaeneura-panda":{"t":[2,112,11],"p":[[21,1000,0,500,373,"cc-by","Wynand Uys",58138521],[21,0,380,500,351,"cc-by-nc","tjeerd",217903189]]},"pseudonympha-gaika":{"t":[2,113,11],"p":[[21,500,380,500,333,"cc0","Philip Precey",609227454],[21,1000,380,500,334,"cc0","Philip Precey",609227483]]},"pseudonympha-machacha":{"t":[2,114,11],"p":[[21,0,760,500,375,"cc-by","Seth Musker",29650609],[21,500,760,500,375,"cc-by","Seth Musker",29650651]]},"pseudonympha-magoides":{"t":[2,115,11],"p":[[21,1000,760,344,380,"cc-by-nc","Marie Delport",195428441],[21,0,1140,500,333,"cc-by-nc","Heinrich Human",309912574]]},"pseudonympha-paludis":{"t":[2,116,11],"p":[[21,500,1140,500,302,"cc-by-sa","Tony Rebelo",113356179],[21,1000,1140,452,380,"cc-by-nc","Lourens Erasmus",601280968]]},"pseudonympha-poetula":{"t":[2,117,11],"p":[[21,0,1520,315,380,"cc-by-nc","Lourens Erasmus",742915805],[21,315,1520,500,375,"cc-by-nc","Anthony Walton",26275649]]},"pseudonympha-varii":{"t":[2,118,11],"p":[[21,815,1520,371,380,"cc-by","desertnaturalist",466366107],[21,0,1900,494,380,"cc-by-nc","stevenjonvincent",343076332]]},"serradinga-clarki":{"t":[2,119,11],"p":[[22,0,0,214,380,"cc-by-nc","Aliza",771976315],[22,214,0,500,370,"cc-by-sa","Brian du Preez",15753992]],"n":"Dingana clarki"},"stygionympha-curlei":{"t":[2,120,11],"p":[[22,714,0,500,332,"cc-by-nc","riana60",15350504],[22,0,380,361,380,"cc-by-nc","petersmithassagay",332895324]]},"stygionympha-scotina":{"t":[2,121,11],"p":[[22,361,380,500,333,"cc-by-nc","Karin Mitton",358500994],[22,861,380,500,357,"cc-by-nc","geoff_lockwood",458656883]]},"stygionympha-wichgrafi":{"t":[2,122,11],"p":[[22,0,760,500,333,"cc-by-nc","Richard Gill",51616458],[22,500,760,271,380,"cc-by","Dr. Alexey Yakovlev",672890659]]},"ypthima-asterope":{"t":[2,123,11],"p":[[22,771,760,500,333,"cc-by-nc","Niall Perrins",576814569],[22,0,1140,500,333,"cc-by-nc","Niall Perrins",576814571]]},"ypthima-granulosa":{"t":[2,124,11],"p":[[22,500,1140,500,333,"cc-by-nc","sandilombard",762761600],[22,1000,1140,500,372,"cc-by-nc-sa","Jerry Oldenettel",2095613]]},"ypthima-impura":{"t":[2,125,11],"p":[[22,0,1520,500,334,"cc-by-nc","Roelof van der Breggen",103983991],[22,500,1520,500,375,"cc-by-nc","Felix Riegel",327432346]]},"alaena-amazoula":{"t":[3,0,11],"p":[[22,1000,1520,285,380,"cc-by-nc","Richard Gill",50492533],[22,0,1900,399,380,"cc-by-nc","Brad Hean",772287996]]},"baliochila-aslanga":{"t":[3,1,11],"p":[[23,0,0,500,333,"cc-by-nc","sandilombard",774455221],[23,500,0,500,357,"cc-by","Wynand Uys",15344636]]},"baliochila-lipara":{"t":[3,2,11],"p":[[23,1000,0,285,380,"cc-by-nc","Michael Pelham",187876187]]},"cnodontes-penningtoni":{"t":[3,3,11],"p":[[23,0,380,440,380,"cc-by-nc","Lourens Erasmus",182836147],[23,440,380,499,380,"cc-by-nc","Kate Braun",449041529]]},"durbania-amakosa":{"t":[3,4,11],"p":[[23,939,380,441,380,"cc-by-sa","Brian du Preez",15683677],[23,0,760,437,380,"cc-by","Robert Taylor",15805030]]},"durbania-limbata":{"t":[3,5,11],"p":[[23,437,760,171,380,"cc-by-nc","Anthony Walton",362345967],[23,608,760,171,380,"cc-by-nc","Anthony Walton",362345953]]},"ornipholidotos-peucetia":{"t":[3,6,11],"p":[[23,779,760,389,380,"cc-by-nc","maritzasouthafrica",173589421],[23,0,1140,500,328,"cc-by-nc","Sharon Louw",453543310]]},"pentila-tropicalis":{"t":[3,7,11],"p":[[23,500,1140,398,380,"cc-by-nc","Peter Vos",11871978],[23,898,1140,500,333,"cc-by-sa","Dylan Leonard",495633274]]},"teriomima-zuluana":{"t":[3,8,11],"p":[[23,0,1520,500,333,"cc-by-nc","Ryan Tippett",545264091],[23,500,1520,402,380,"cc-by-nc","Andrew Kruger",689067018]]},"lachnocnema-bibulus":{"t":[3,9,11],"p":[[24,0,0,380,380,"cc-by","Sunčana Bradley",12232624],[24,380,0,391,380,"cc-by-nc","magdastlucia",16069549]]},"lachnocnema-durbani":{"t":[3,10,11],"p":[[24,771,0,438,380,"cc-by-sa","Brian du Preez",15435408],[24,0,380,446,380,"cc-by-nc","Mary Ellen Lindsay",687815353]]},"lachnocnema-laches":{"t":[3,11,11],"p":[[24,446,380,380,380,"cc-by","Sunčana Bradley",35094380],[24,826,380,471,380,"cc-by","Wynand Uys",188981013]]},"thestor-basutus":{"t":[3,12,11],"p":[[24,0,760,392,380,"cc-by","desertnaturalist",472983355],[24,392,760,353,380,"cc-by-sa","Brian du Preez",15749421]],"n":"Thestor basuta"},"aloeides-aranda":{"t":[3,13,11],"p":[[24,745,760,401,380,"cc-by-nc","Fanie",558851753],[24,0,1140,500,375,"cc-by-sa","JMK",11745728]]},"aloeides-damarensis":{"t":[3,14,11],"p":[[24,500,1140,500,375,"cc-by-nc","tjeerd",28135132],[24,1000,1140,500,333,"cc-by-nc","Andre Harmse",172098299]]},"aloeides-dryas":{"t":[3,15,11],"p":[[24,0,1520,500,333,"cc0","Jimmy Whatmore",238096558],[24,500,1520,500,333,"cc0","Andrew Deacon",230871291]]},"aloeides-henningi":{"t":[3,16,11],"p":[[24,1000,1520,500,375,"cc-by-nc","steveball",108001880],[24,0,1900,178,380,"cc-by-nc","Lourens Erasmus",97879002]]},"aloeides-molomo":{"t":[3,17,11],"p":[[25,0,0,500,375,"cc-by","katuchka",331251560],[25,500,0,364,380,"cc-by-nc","Phil Benstead",120401717]]},"aloeides-oreas":{"t":[3,18,11],"p":[[25,864,0,500,334,"cc-by-nc","Heinrich Human",275569139],[25,0,380,500,334,"cc-by-nc","Heinrich Human",275569266]]},"aloeides-penningtoni":{"t":[3,19,11],"p":[[25,500,380,500,333,"cc-by","Svyatoslav Knyazev",346126187],[25,1000,380,500,231,"cc-by-nc","Richard McKibbin",462517927]]},"aloeides-susanae":{"t":[3,20,11],"p":[[25,0,760,500,301,"cc-by-nc","Ryan Tippett",611618427],[25,500,760,415,380,"cc-by-nc","Brad Hean",593693834]]},"aloeides-swanepoeli":{"t":[3,21,11],"p":[[25,915,760,475,380,"cc-by-nc","Lourens Erasmus",237078184],[25,0,1140,410,380,"cc-by-nc","Andrew Kruger",579304727]]},"aloeides-taikosama":{"t":[3,22,11],"p":[[25,410,1140,372,380,"cc-by-sa","Andrew Hankey",15106851],[25,782,1140,370,380,"cc-by-nc","brianrode",455057151]]},"aloeides-titei":{"t":[3,23,11],"p":[[25,1152,1140,383,380,"cc-by","desertnaturalist",466547150],[25,0,1520,500,323,"cc-by-nc","felicitygrundlingh",669164634]]},"aloeides-trimeni":{"t":[3,24,11],"p":[[25,500,1520,500,333,"cc-by-nc","Marie Delport",351632295],[25,1000,1520,403,380,"cc-by-sa","Brian du Preez",15685286]]},"aphnaeus-hutchinsonii":{"t":[3,25,11],"p":[[26,0,0,500,375,"cc-by-nc","steveball",49170061],[26,500,0,500,375,"cc-by-nc","steveball",49170023]]},"axiocerses-amanga":{"t":[3,26,11],"p":[[26,1000,0,466,380,"cc-by-nc-sa","Bart  Wursten",792951],[26,0,380,387,380,"cc-by-nc","brianrode",598948005]]},"axiocerses-croesus":{"t":[3,27,11],"p":[[26,387,380,380,380,"cc-by-nc","Gareth Yearsley",64404892],[26,767,380,396,380,"cc-by-nc","riana60",15801212]]},"axiocerses-tjoane":{"t":[3,28,11],"p":[[26,0,760,500,365,"cc-by-nc","Vaughan Jessnitz",341868605],[26,500,760,353,380,"cc-by-nc","brianrode",384039297]]},"chloroselas-mazoensis":{"t":[3,29,11],"p":[[26,853,760,500,246,"cc-by-nc","louiseviljoen",258920637]]},"chloroselas-pseudozeritis":{"t":[3,30,11],"p":[[26,0,1140,500,375,"cc-by-nc","william van Niekerk",113445214],[26,500,1140,380,380,"cc-by","Andy Workman",330696906]]},"chrysoritis-aethon":{"t":[3,31,11],"p":[[26,880,1140,441,380,"cc-by-nc","qgrobler",368836246],[26,0,1520,465,380,"cc-by-nc","maritzasouthafrica",15291243]]},"chrysoritis-lycegenes":{"t":[3,32,11],"p":[[26,465,1520,500,375,"cc-by-nc","Anthony Walton",23233875],[26,965,1520,500,375,"cc-by-nc","Anthony Walton",26273591]],"n":"Chrysoritis lyncurium"},"chrysoritis-natalensis":{"t":[3,33,11],"p":[[27,0,0,457,380,"cc-by-sa","Brian du Preez",15526427],[27,457,0,500,353,"cc-by-nc","qgrobler",15457829]],"n":"Chrysoritis chrysaor"},"chrysoritis-pelion":{"t":[3,34,11],"p":[[27,957,0,500,375,"cc-by","Seth Musker",31052062],[27,0,380,500,375,"cc-by-nc","Felix Riegel",324113659]]},"cigaritis-apelles":{"t":[3,35,11],"p":[[27,500,380,328,275,"cc0","Andrew Deacon",29248743]]},"cigaritis-ella":{"t":[3,36,11],"p":[[27,828,380,500,333,"cc-by-nc","Ryan Tippett",536582215],[27,0,760,500,333,"cc-by-nc","mlouwsma",36132631]]},"cigaritis-mozambica":{"t":[3,37,11],"p":[[27,500,760,354,380,"cc-by","desertnaturalist",484050032],[27,854,760,496,380,"cc-by","Alan Manson",58478713]]},"cigaritis-natalensis":{"t":[3,38,11],"p":[[27,0,1140,500,375,"cc-by-nc","steveball",38333793],[27,500,1140,366,380,"cc-by-nc","Graeme White",638516]]},"cigaritis-phanes":{"t":[3,39,11],"p":[[27,866,1140,500,352,"cc-by-nc","tjeerd",4938907],[27,0,1520,382,380,"cc-by","Peter Archdale",10948700]]},"crudaria-leroma":{"t":[3,40,11],"p":[[27,382,1520,500,372,"cc-by-nc","Corné Rautenbach",469529131],[27,882,1520,500,378,"cc-by-nc","Corné Rautenbach",469528965]]},"lycaena-clarki":{"t":[3,41,11],"p":[[28,0,0,500,333,"cc-by-nc","Heinrich Human",612998770],[28,500,0,500,375,"cc-by-nc","Felix Riegel",318519052]],"n":"Lafron clarki"},"capys-alphaeus":{"t":[3,42,11],"p":[[28,1000,0,500,333,"cc-by-nc","Heather and Andrew Hodgson",485963097],[28,0,380,500,376,"cc-by-nc","Sally Adam",369922493]],"n":"Capys alpheus"},"capys-disjunctus":{"t":[3,43,11],"p":[[28,500,380,500,315,"cc-by-nc","Lourens Erasmus",428180260],[28,1000,380,500,377,"cc-by","Sunčana Bradley",252428902]]},"deudorix-antalus":{"t":[3,44,11],"p":[[28,0,760,409,380,"cc-by","desertnaturalist",464161671],[28,409,760,463,380,"cc-by-nc-sa","Jerry Oldenettel",874969]],"n":"Capys antalus"},"deudorix-dariaves":{"t":[3,45,11],"p":[[28,872,760,171,380,"cc-by-nc","Elize Geraghty",404610569],[28,1043,760,470,380,"cc-by-nc","hemsonjk",274916129]],"n":"Capys dariaves"},"deudorix-dinochares":{"t":[3,46,11],"p":[[28,0,1140,285,380,"cc-by-nc","Richard Gill",52306092],[28,285,1140,500,333,"cc0","Andrew Deacon",252410445]],"n":"Capys dinochares"},"deudorix-dinomenes":{"t":[3,47,11],"p":[[28,785,1140,494,380,"cc-by-nc","magdastlucia",49613389],[28,0,1520,500,375,"cc-by-nc","cwlonie6626",688430612]],"n":"Capys dinomenes"},"deudorix-diocles":{"t":[3,48,11],"p":[[28,500,1520,500,358,"cc-by-nc","timmcclurg",284449964],[28,1000,1520,456,380,"cc-by-nc","timmcclurg",256491346]],"n":"Capys diocles"},"hypolycaena-buxtoni":{"t":[3,49,11],"p":[[29,0,0,500,375,"cc-by-nc","petersmithassagay",515510156],[29,500,0,190,380,"cc-by-nc","Brad Hean",485906212]]},"hypolycaena-lochmophila":{"t":[3,50,11],"p":[[29,690,0,399,380,"cc-by-nc","magdastlucia",26559569],[29,1089,0,395,380,"cc-by-nc","magdastlucia",40837272]]},"hypolycaena-philippus":{"t":[3,51,11],"p":[[29,0,380,401,380,"cc-by","Wynand Uys",61948139],[29,401,380,414,380,"cc-by-sa","Grmanners",927882]]},"iolaus-alienus":{"t":[3,52,11],"p":[[29,815,380,500,375,"cc-by-nc","steveball",102185382],[29,0,760,500,375,"cc-by-nc","steveball",50031365]]},"iolaus-diametra":{"t":[3,53,11],"p":[[29,500,760,408,380,"cc-by-nc","Lourens Erasmus",661932765],[29,908,760,359,380,"cc-by","Robert Taylor",15962648]]},"iolaus-mimosae":{"t":[3,54,11],"p":[[29,0,1140,500,375,"cc-by-nc","steveball",63000464],[29,500,1140,372,380,"cc-by-sa","Brian du Preez",15336531]]},"iolaus-pallene":{"t":[3,55,11],"p":[[29,872,1140,349,380,"cc-by-nc","Lourens Erasmus",441516155],[29,0,1520,500,375,"cc-by-nc","Richard Johnstone",252248067]]},"iolaus-sidus":{"t":[3,56,11],"p":[[29,500,1520,500,333,"cc-by-nc","sandilombard",755558873],[29,1000,1520,500,333,"cc-by-nc","Martin Grimm",890497]]},"iolaus-silarus":{"t":[3,57,11],"p":[[30,0,0,465,380,"cc-by-nc","qgrobler",421523957],[30,465,0,475,380,"cc-by-nc","copper",62769020]]},"iolaus-silas":{"t":[3,58,11],"p":[[30,940,0,285,380,"cc-by-nc","Greg Brown",641857341],[30,0,380,500,333,"cc-by-nc","Gavin Hazell",250809865]]},"iolaus-trimeni":{"t":[3,59,11],"p":[[30,500,380,500,375,"cc-by-nc","steveball",406086784],[30,1000,380,500,332,"cc-by-sa","Andrew Hankey",14363926]]},"leptomyrina-gorgias":{"t":[3,60,11],"p":[[30,0,760,380,380,"cc-by","Sunčana Bradley",12235260],[30,380,760,500,333,"cc-by-nc","sandilombard",756361413]]},"leptomyrina-hirundo":{"t":[3,61,11],"p":[[30,880,760,285,380,"cc-by-nc","Anna",359499830],[30,0,1140,500,334,"cc0","Andrew Deacon",449249820]]},"myrina-dermaptera":{"t":[3,62,11],"p":[[30,500,1140,387,380,"cc-by-nc","Mary Ellen Lindsay",507852885],[30,887,1140,500,350,"cc-by-nc","magdastlucia",14460878]]},"myrina-silenus":{"t":[3,63,11],"p":[[30,0,1520,283,380,"cc-by-nc","Val Marsh",67467389],[30,283,1520,500,333,"cc-by-nc","Marie Delport",203931275]]},"stugeta-bowkeri":{"t":[3,64,11],"p":[[30,783,1520,376,380,"cc-by-nc","cirolana",445114243],[30,1159,1520,365,380,"cc-by-sa","Brian du Preez",15340687]]},"anthene-amarah":{"t":[3,65,11],"p":[[31,0,0,397,380,"cc-by-nc","Phil White",113198858],[31,397,0,467,380,"cc-by-nc","magdastlucia",13855985]]},"anthene-butleri":{"t":[3,66,11],"p":[[31,864,0,500,334,"cc-by-nc","Doug Charlton",156250183],[31,0,380,455,380,"cc-by-nc","Chrissie Fourie",62705420]],"n":"Anthene livida"},"anthene-contrastata":{"t":[3,67,11],"p":[[31,455,380,253,380,"cc-by-nc","Ruben Foquet",493637764],[31,708,380,339,380,"cc-by-nc","Vaughan Jessnitz",618684726]],"n":"Anthene dulcis"},"anthene-definita":{"t":[3,68,11],"p":[[31,1047,380,500,334,"cc-by-nc","Edwin Dwyer",415338498],[31,0,760,500,332,"cc-by-nc","simondenis142857",59747445]]},"anthene-kersteni":{"t":[3,69,11],"p":[[31,500,760,413,380,"cc-by-nc","crispinhemson",496801460],[31,913,760,453,380,"cc-by-nc","Peter Small",453885242]],"n":"Anthene larydas"},"anthene-lemnos":{"t":[3,70,11],"p":[[31,0,1140,500,349,"cc-by-nc","Richard Johnstone",311979673],[31,500,1140,500,322,"cc-by-nc","Vaughan Jessnitz",761604163]]},"anthene-liodes":{"t":[3,71,11],"p":[[31,1000,1140,500,333,"cc-by-nc","sharon stanton",528514199],[31,0,1520,479,380,"cc-by-nc","Richard Johnstone",300100780]]},"anthene-millari":{"t":[3,72,11],"p":[[31,479,1520,285,380,"cc-by-nc","Greg Brown",699091434],[31,764,1520,389,380,"cc0","galpinmd",458830342]]},"anthene-minima":{"t":[3,73,11],"p":[[32,0,0,464,348,"cc-by","Seth Musker",30020731]]},"anthene-otacilia":{"t":[3,74,11],"p":[[32,464,0,500,331,"cc-by-nc","Vaughan Jessnitz",761604688],[32,964,0,500,366,"cc-by-nc","Vaughan Jessnitz",761604689]]},"anthene-princeps":{"t":[3,75,11],"p":[[32,0,380,427,380,"cc-by-nc","brianrode",725652774],[32,427,380,380,380,"cc-by-nc","Richard Johnstone",320511308]]},"anthene-talboti":{"t":[3,76,11],"p":[[32,807,380,500,375,"cc-by-nc","Felix Riegel",612960835],[32,0,760,285,380,"cc-by","Robert Taylor",193615528]]},"actizera-lucida":{"t":[3,77,11],"p":[[32,285,760,500,342,"cc-by-nc","Lourens Erasmus",626296517],[32,785,760,458,380,"cc-by","Wynand Uys",392815921]]},"azanus-jesous":{"t":[3,78,11],"p":[[32,0,1140,359,380,"cc-by-nc","Daryl de Beer",468273898],[32,359,1140,500,333,"cc-by-nc","Andre Harmse",171702229]]},"azanus-mirza":{"t":[3,79,11],"p":[[32,859,1140,500,347,"cc-by-nc","Adedotun Ajibade",875745],[32,0,1520,500,345,"cc-by-nc","Corné Rautenbach",470076686]]},"azanus-moriqua":{"t":[3,80,11],"p":[[32,500,1520,366,380,"cc-by-sa","Brian du Preez",15708927],[32,866,1520,500,333,"cc-by-nc","Marie Delport",211463469]]},"azanus-natalensis":{"t":[3,81,11],"p":[[33,0,0,500,333,"cc-by-nc","Marie Delport",211457181],[33,500,0,500,333,"cc-by-nc","Martin Grimm",19843890]]},"azanus-ubaldus":{"t":[3,82,11],"p":[[33,1000,0,500,333,"cc-by","Vijay Vanaparthy",40738425],[33,0,380,500,304,"cc-by-nc","Ryan Tippett",580869652]]},"brephidium-metophis":{"t":[3,83,11],"p":[[33,500,380,429,380,"cc-by-nc","Marion Maclean",30587949],[33,929,380,358,380,"cc-by-nc","Marion Maclean",15507881]]},"cacyreus-lingeus":{"t":[3,84,11],"p":[[33,0,760,500,352,"cc-by-nc","Erik",55885295],[33,500,760,369,380,"cc-by-nc","Gavin Falck",348507873]]},"cacyreus-marshalli":{"t":[3,85,11],"p":[[33,869,760,500,333,"cc-by-nc","keithhamshank",699149787],[33,0,1140,214,380,"cc-by-nc","Christopher Hamman",452224732]]},"cacyreus-tespis":{"t":[3,86,11],"p":[[33,214,1140,463,380,"cc-by-nc","Daryl de Beer",425993427],[33,677,1140,500,363,"cc-by-nc","Colin Ralston",17501352]],"n":"Cacyreus fracta"},"cacyreus-virilis":{"t":[3,87,11],"p":[[33,1177,1140,379,380,"cc-by-nc","copper",14754593],[33,0,1520,428,380,"cc-by-nc","Brad Hean",472919189]]},"chilades-trochylus":{"t":[3,88,11],"p":[[33,428,1520,500,305,"cc-by-nc","connorbarr",746384886],[33,928,1520,500,380,"cc-by","Ryan van Huyssteen",15575836]],"n":"Freyeria trochylus"},"cupidopsis-cissus":{"t":[3,89,11],"p":[[34,0,0,214,380,"cc-by-nc","Elize Geraghty",757877966],[34,214,0,500,334,"cc-by-nc","Vaughan Jessnitz",341589711]]},"cupidopsis-jobates":{"t":[3,90,11],"p":[[34,714,0,380,380,"cc-by","Stefan Wolmarans",462401227],[34,0,380,500,375,"cc0","Andrew Deacon",15592216]]},"eicochrysops-hippocrates":{"t":[3,91,11],"p":[[34,500,380,500,375,"cc-by-nc","Richard Johnstone",441024817],[34,1000,380,500,364,"cc-by-nc","Kate Braun",15726851]]},"eicochrysops-messapus":{"t":[3,92,11],"p":[[34,0,760,500,370,"cc-by-nc","Ian Smith",762684121],[34,500,760,500,375,"cc-by-nc","Felix Riegel",401170463]]},"euchrysops-barkeri":{"t":[3,93,11],"p":[[34,1000,760,500,347,"cc-by-nc","Sharon Louw",376812887],[34,0,1140,393,380,"cc-by-sa","Mark Liptrot",194637930]]},"euchrysops-dolorosa":{"t":[3,94,11],"p":[[34,393,1140,456,316,"cc-by-nc","Lourens Erasmus",700285288],[34,849,1140,500,359,"cc-by-nc","Andre Coetzer",488189675]]},"euchrysops-malathana":{"t":[3,95,11],"p":[[34,0,1520,285,380,"cc-by-nc","GBenavidesV",644760348],[34,285,1520,500,333,"cc-by-nc","Martin Grimm",963643]]},"euchrysops-osiris":{"t":[3,96,11],"p":[[34,785,1520,443,380,"cc-by-nc","hemsonjk",470527878],[34,0,1900,475,380,"cc-by-nc","Corné Rautenbach",449338121]]},"euchrysops-subpallida":{"t":[3,97,11],"p":[[35,0,0,500,375,"cc-by-nc","John Wilkinson",581551605],[35,500,0,500,333,"cc-by-nc","desireedavis",483206364]]},"harpendyreus-noquasa":{"t":[3,98,11],"p":[[35,1000,0,295,380,"cc-by-nc","Ian Stirling",603289702],[35,0,380,500,375,"cc-by-nc","Felix Riegel",254644630]]},"harpendyreus-tsomo":{"t":[3,99,11],"p":[[35,500,380,428,380,"cc-by-sa","Brian du Preez",15683647],[35,928,380,424,380,"cc-by-sa","Brian du Preez",15683643]]},"lampides-boeticus":{"t":[3,100,11],"p":[[35,0,760,500,380,"cc-by-nc","Corrie du Toit",306238070],[35,500,760,500,323,"cc-by-nc","chengailim",47345225]]},"lepidochrysops-asteris":{"t":[3,101,11],"p":[[35,1000,760,431,380,"cc-by-nc","Sally Adam",33285402],[35,0,1140,458,380,"cc-by-nc","Sally Adam",262037702]]},"lepidochrysops-ignota":{"t":[3,102,11],"p":[[35,458,1140,214,380,"cc-by-nc","jasonboycebirder",236534730],[35,672,1140,500,333,"cc-by-nc","Michelle Buys",593323951]]},"lepidochrysops-ketsi":{"t":[3,103,11],"p":[[35,0,1520,500,375,"cc0","galpinmd",458446005],[35,500,1520,500,375,"cc-by-nc","steveball",111222716]]},"lepidochrysops-patricia":{"t":[3,104,11],"p":[[35,1000,1520,500,333,"cc-by-nc","Marie Delport",180587883],[35,0,1900,500,333,"cc-by-nc","Marie Delport",170180607]]},"lepidochrysops-plebeia":{"t":[3,105,11],"p":[[36,0,0,285,380,"cc-by-nc","steveball",755615598],[36,285,0,500,333,"cc-by-nc","Andre Harmse",245697338]]},"lepidochrysops-procera":{"t":[3,106,11],"p":[[36,785,0,500,375,"cc-by-nc","steveball",236051971],[36,0,380,318,380,"cc-by-nc","steveball",326245874]]},"lepidochrysops-swanepoeli":{"t":[3,107,11],"p":[[36,318,380,393,380,"cc-by-nc","Lourens Erasmus",441515658],[36,711,380,407,380,"cc-by-nc","Lourens Erasmus",441515101]]},"lepidochrysops-tantalus":{"t":[3,108,11],"p":[[36,1118,380,365,380,"cc-by-sa","Brian du Preez",15794451],[36,0,760,366,380,"cc-by-nc","Vaughan Jessnitz",761632581]]},"lepidochrysops-variabilis":{"t":[3,109,11],"p":[[36,366,760,500,375,"cc-by","katuchka",330846362],[36,866,760,500,375,"cc-by","katuchka",330846373]]},"leptotes-brevidentatus":{"t":[3,110,11],"p":[[36,0,1140,500,334,"cc-by-nc","Roelof van der Breggen",103984771]]},"leptotes-pirithous":{"t":[3,111,11],"p":[[36,500,1140,500,375,"cc-by-nc","Pavel Vojtek",58803625],[36,1000,1140,500,334,"cc-by-nc","microodyssey",344075097]]},"leptotes-pulchra":{"t":[3,112,11],"p":[[36,0,1520,500,375,"cc-by-nc","Thomas Desloges",48436102],[36,500,1520,500,362,"cc-by-nc","Ryan Tippett",527984412]]},"oraidium-barberae":{"t":[3,113,11],"p":[[37,0,0,422,380,"cc-by-nc","Craig Peter",349627584],[37,422,0,332,380,"cc-by-sa","Brian du Preez",15435428]],"n":"Brephidium barberae"},"orachrysops-ariadne":{"t":[3,114,11],"p":[[37,754,0,500,355,"cc-by-nc","Sharon Louw",390440122],[37,0,380,500,362,"cc-by-nc","Sharon Louw",390440179]]},"orachrysops-lacrimosa":{"t":[3,115,11],"p":[[37,500,380,500,333,"cc-by-nc","Angus Burns",587381224],[37,1000,380,500,333,"cc-by-nc","Angus Burns",587380827]]},"orachrysops-nasutus":{"t":[3,116,11],"p":[[37,0,760,500,375,"cc-by-nc","Andrew Kruger",591546418],[37,500,760,500,375,"cc-by-nc","Felix Riegel",318823125]]},"orachrysops-subravus":{"t":[3,117,11],"p":[[37,1000,760,471,380,"cc-by","Sunčana Bradley",450802847],[37,0,1140,500,355,"cc-by-sa","Brian du Preez",15793879]]},"pseudonacaduba-sichela":{"t":[3,118,11],"p":[[37,500,1140,500,357,"cc-by-nc","shirdipam",84326299],[37,1000,1140,500,375,"cc-by-nc","John Wilkinson",576335599]]},"tarucus-bowkeri":{"t":[3,119,11],"p":[[37,0,1520,500,344,"cc-by-nc","maritzasouthafrica",15290375],[37,500,1520,303,380,"cc-by","Sunčana Bradley",359750843]]},"tarucus-sybaris":{"t":[3,120,11],"p":[[37,803,1520,378,380,"cc-by-sa","Alan Manson",759997],[37,1181,1520,360,380,"cc-by-nc","Grant Egen",472462278]]},"tuxentius-calice":{"t":[3,121,11],"p":[[38,0,0,253,380,"cc-by-nc","Martin Grimm",846772],[38,253,0,500,364,"cc-by-nc","Andre Coetzer",471429507]]},"tuxentius-melaena":{"t":[3,122,11],"p":[[38,753,0,382,380,"cc-by-nc","copper",65351953],[38,1135,0,415,380,"cc-by-nc","Christine Sydes",125875650]]},"uranothauma-nubifer":{"t":[3,123,11],"p":[[38,0,380,427,380,"cc-by-nc","Anton",605433712],[38,427,380,382,380,"cc-by-nc","tapaculo99",6429744]]},"zintha-hintza":{"t":[3,124,11],"p":[[38,809,380,500,375,"cc-by-nc","Elmé Coetzer",472187077],[38,0,760,409,380,"cc-by-nc","Fanie",540068724]]},"zizeeria-knysna":{"t":[3,125,11],"p":[[38,409,760,422,380,"cc0","brianvds",600951120],[38,831,760,453,380,"cc-by-sa","Alan Manson",345698]]},"zizina-otis":{"t":[3,126,11],"p":[[38,1284,760,214,380,"cc-by-nc","Elize Geraghty",465146693],[38,0,1140,384,256,"cc-by-nc","Brad Hean",466742330]]},"zizula-hylax":{"t":[3,127,11],"p":[[38,384,1140,435,380,"cc-by-nc","magdastlucia",345691969],[38,819,1140,500,377,"cc-by","Marco Chan",154379911]]},"coeliades-anchises":{"t":[4,0,7],"p":[[38,0,1520,500,324,"cc-by-nc","Elke Entenmann",66776438],[38,500,1520,500,333,"cc-by","Kian Hayles-Cotton",319569664]]},"coeliades-forestan":{"t":[4,1,7],"p":[[39,0,0,500,345,"cc-by-sa","Mark Liptrot",194704088],[39,500,0,451,380,"cc-by-nc","brianrode",594009029]]},"coeliades-keithloa":{"t":[4,2,7],"p":[[39,951,0,500,333,"cc-by","Sunčana Bradley",91672289],[39,0,380,403,380,"cc-by-nc","Lourens Erasmus",662029572]]},"coeliades-libeon":{"t":[4,3,7],"p":[[39,403,380,500,380,"cc-by-nc","hemsonjk",269231977],[39,903,380,253,380,"cc-by-nc","graham_g",669513786]]},"coeliades-lorenzo":{"t":[4,4,7],"p":[[39,0,760,500,323,"cc-by-nc","Vaughan Jessnitz",774179384],[39,500,760,356,380,"cc-by-nc","Kim Kuntze",776596102]]},"coeliades-pisistratus":{"t":[4,5,7],"p":[[39,856,760,500,351,"cc-by-nc","samjac",598510378],[39,0,1140,297,380,"cc-by-sa","Ryan van Huyssteen",2110971]]},"abantis-bicolor":{"t":[4,6,7],"p":[[39,297,1140,271,380,"cc-by-sa","yakovlev.alexey",68351577],[39,568,1140,368,380,"cc-by-nc","Mary Ellen Lindsay",371754689]]},"abantis-paradisea":{"t":[4,7,7],"p":[[39,936,1140,500,281,"cc-by","John Lyakurwa",115408925],[39,0,1520,335,380,"cc-by-nc","Lourens Erasmus",484091502]]},"abantis-tettensis":{"t":[4,8,7],"p":[[39,335,1520,492,380,"cc-by-nc","Vaughan Jessnitz",761596290],[39,827,1520,297,380,"cc-by-nc","Vaughan Jessnitz",761596173]]},"abantis-venosa":{"t":[4,9,7],"p":[[40,0,0,500,357,"cc-by-nc","shirdipam",50238590],[40,500,0,500,330,"cc-by-nc","Vaughan Jessnitz",328137476]]},"calleagris-kobela":{"t":[4,10,7],"p":[[40,1000,0,482,380,"cc-by-nc","Alex Lamoreaux",22392440],[40,0,380,500,301,"cc-by-nc","Craig Peter",516499096]],"n":"Kobelana kobela"},"caprona-pillaana":{"t":[4,11,7],"p":[[40,500,380,439,380,"cc-by-nc","brianrode",717895941],[40,939,380,500,334,"cc-by-nc","lance_robinson",375559795]],"n":"Abantis pillaana"},"celaenorrhinus-mokeezi":{"t":[4,12,7],"p":[[40,0,760,500,375,"cc-by-nc","Suvarna Parbhoo Mohan",15444198],[40,500,760,477,380,"cc-by-nc","Helen Badenhorst",324991539]],"n":"Apallaga mokeezi"},"eagris-nottoana":{"t":[4,13,7],"p":[[40,977,760,298,380,"cc-by-nc","brianrode",674474541],[40,0,1140,500,333,"cc-by-nc","Ruan Booysen",350915092]]},"eretis-djaelaelae":{"t":[4,14,7],"p":[[40,500,1140,378,380,"cc-by","Henry de Lange",70516683],[40,878,1140,435,380,"cc-by-nc","Peter Vos",226858463]]},"eretis-umbra":{"t":[4,15,7],"p":[[40,0,1520,500,355,"cc-by-sa","Brian du Preez",15396677],[40,500,1520,500,380,"cc-by-nc","Richard Gill",50316431]]},"gomalia-elma":{"t":[4,16,7],"p":[[40,1000,1520,500,333,"cc-by-nc","Marie Delport",124820162],[40,0,1900,500,375,"cc-by","Theivaprakasham Hari",46137840]]},"leucochitonea-levubu":{"t":[4,17,7],"p":[[41,0,0,500,361,"cc-by-nc","copper",80401244],[41,500,0,474,380,"cc-by-nc","copper",29824263]],"n":"Abantis levubu"},"netrobalane-canopus":{"t":[4,18,7],"p":[[41,974,0,380,380,"cc-by","Sunčana Bradley",68357002],[41,0,380,471,380,"cc-by-sa","Mark Liptrot",240740171]],"n":"Abantis canopus"},"sarangesa-motozi":{"t":[4,19,7],"p":[[41,471,380,488,380,"cc-by","Wynand Uys",15365375],[41,959,380,380,380,"cc-by","Sunčana Bradley",31911684]]},"sarangesa-phidyle":{"t":[4,20,7],"p":[[41,0,760,500,333,"cc-by-nc","Martin Grimm",2548261],[41,500,760,500,333,"cc-by-nc","lance_robinson",443996121]]},"sarangesa-ruona":{"t":[4,21,7],"p":[[41,1000,760,500,348,"cc-by-nc","Bart Wursten",97319899],[41,0,1140,285,380,"cc-by-nc","lucystofberg",752792845]]},"sarangesa-seineri":{"t":[4,22,7],"p":[[41,285,1140,500,346,"cc-by-nc","brianrode",432025112],[41,785,1140,500,375,"cc-by-nc","Graeme White",637586]]},"spialia-asterodia":{"t":[4,23,7],"p":[[41,0,1520,396,380,"cc-by-sa","Brian du Preez",15466849],[41,396,1520,408,380,"cc-by-sa","Brian du Preez",15466851]],"n":"Agyllia asterodia"},"spialia-confusa":{"t":[4,24,7],"p":[[41,804,1520,500,376,"cc-by-nc","Corrie du Toit",304454706],[41,0,1900,500,335,"cc-by-nc","Bart Wursten",71969797]],"n":"Ernsta confusa"},"spialia-delagoae":{"t":[4,25,7],"p":[[42,0,0,384,380,"cc-by-nc","brianrode",711999166],[42,384,0,500,376,"cc-by-nc","drraath",354229245]],"n":"Ernsta delagoae"},"spialia-depauperata":{"t":[4,26,7],"p":[[42,884,0,406,380,"cc-by-nc","brianrode",709598490],[42,0,380,500,375,"cc-by-nc","Lourens Erasmus",591535902]],"n":"Ernsta depauperata"},"spialia-diomus":{"t":[4,27,7],"p":[[42,500,380,500,375,"cc-by-nc","Felix Riegel",321375801],[42,1000,380,285,380,"cc-by-nc","Athol Ferguson",262768748]],"n":"Spialia ferax"},"spialia-dromus":{"t":[4,28,7],"p":[[42,0,760,500,362,"cc-by-nc","James Steamer",735159],[42,500,760,500,333,"cc-by-nc","Heinrich Human",306440088]],"n":"Ernsta dromus"},"spialia-mafa":{"t":[4,29,7],"p":[[42,1000,760,500,333,"cc-by-nc","Heather and Andrew Hodgson",444506456],[42,0,1140,500,375,"cc-by-nc","steveball",111222697]]},"spialia-secessus":{"t":[4,30,7],"p":[[42,500,1140,500,333,"cc-by","Kristof Zyskowski",583084414],[42,1000,1140,500,333,"cc-by","Kristof Zyskowski",583084404]],"n":"Ernsta secessus"},"spialia-spio":{"t":[4,31,7],"p":[[42,0,1520,500,333,"cc-by-nc","Martin Grimm",2546581],[42,500,1520,380,380,"cc-by-nc","Bella Joy",240283975]]},"tagiades-flesus":{"t":[4,32,7],"p":[[42,880,1520,500,336,"cc-by","Wynand Uys",15278432],[42,0,1900,378,380,"cc-by-nc","Phil White",114636235]]},"astictopterus-inornatus":{"t":[4,33,7],"p":[[43,0,0,367,380,"cc-by-nc","Peter Small",464950205],[43,367,0,296,380,"cc-by-nc","peterwebb",16033904]],"n":"Isoteinon inornatus"},"kedestes-barberae":{"t":[4,34,7],"p":[[43,663,0,465,380,"cc-by-nc","Lourens Erasmus",247459855],[43,0,380,500,319,"cc-by-nc","riana60",15695297]],"n":"Trida barberae"},"kedestes-callicles":{"t":[4,35,7],"p":[[43,500,380,500,375,"cc-by-nc","steveball",33354865],[43,1000,380,500,344,"cc-by","Ryan van Huyssteen",15453404]],"n":"Dotta callicles"},"kedestes-chaca":{"t":[4,36,7],"p":[[43,0,760,500,375,"cc-by","Seth Musker",30976452],[43,500,760,285,380,"cc-by","Ren Hoekstra",364020216]],"n":"Nervia chaca"},"kedestes-lenis":{"t":[4,37,7],"p":[[43,785,760,482,380,"cc-by-nc","Fanie",762386027],[43,0,1140,456,380,"cc-by-nc","Daryl de Beer",105025727]]},"kedestes-macomo":{"t":[4,38,7],"p":[[43,456,1140,500,333,"cc-by-nc","lance_robinson",473940783],[43,956,1140,435,380,"cc-by-nc","Craig Peter",516537551]]},"kedestes-mohozutza":{"t":[4,39,7],"p":[[43,0,1520,500,333,"cc-by-nc","sandilombard",617530129],[43,500,1520,500,317,"cc-by-nc","Lourens Erasmus",621081666]],"n":"Nervia mohozutza"},"kedestes-nerva":{"t":[4,40,7],"p":[[43,1000,1520,331,380,"cc-by-nc","Lourens Erasmus",182685777],[43,0,1900,500,371,"cc-by-nc","cirolana",597245421]],"n":"Nervia nerva"},"kedestes-niveostriga":{"t":[4,41,7],"p":[[44,0,0,500,333,"cc-by-nc","Andrew Stephen Morton",187675017],[44,500,0,410,380,"cc-by-nc","Fanie",534890127]]},"kedestes-wallengrenii":{"t":[4,42,7],"p":[[44,910,0,500,375,"cc-by-nc","william van Niekerk",113363253],[44,0,380,467,380,"cc-by-nc","Corné Rautenbach",351818746]],"n":"Nervia wallengrenii"},"metisella-aegipan":{"t":[4,43,7],"p":[[44,467,380,500,333,"cc0","Andrew Deacon",230844506],[44,967,380,390,380,"cc-by-nc","Craig Peter",516553931]]},"metisella-malgacha":{"t":[4,44,7],"p":[[44,0,760,500,347,"cc-by-nc","Gawie Malan",6309319],[44,500,760,409,380,"cc-by","desertnaturalist",472555212]]},"metisella-meninx":{"t":[4,45,7],"p":[[44,909,760,434,380,"cc-by-nc","Jane Trembath",52150157],[44,0,1140,499,380,"cc-by-nc","Jane Trembath",15552744]]},"metisella-metis":{"t":[4,46,7],"p":[[44,499,1140,494,380,"cc-by-nc","Colin Ralston",15627261],[44,993,1140,500,333,"cc-by-nc","Marie Delport",292461500]]},"tsitana-tsita":{"t":[4,47,7],"p":[[44,0,1520,175,380,"cc-by-nc","xihuhuri",611224449],[44,175,1520,500,281,"cc-by-nc","William Maliepaard",757925137]]},"acleros-mackenii":{"t":[4,48,7],"p":[[44,675,1520,500,334,"cc-by","Wynand Uys",15282902],[44,1175,1520,328,380,"cc-by-nc","Peter Vos",19856172]]},"andronymus-neander":{"t":[4,49,7],"p":[[45,0,0,500,375,"cc-by-nc","william van Niekerk",25081239],[45,500,0,410,380,"cc-by-nc","Andre Coetzer",478359458]]},"artitropa-erinnys":{"t":[4,50,7],"p":[[45,910,0,500,333,"cc-by","Sunčana Bradley",25929562],[45,0,380,381,380,"cc-by","Sunčana Bradley",68670342]]},"borbo-borbonica":{"t":[4,51,7],"p":[[45,381,380,500,375,"cc-by-nc","Pavel Vojtek",60422033],[45,881,380,458,380,"cc-by-nc","Richard Johnstone",303605860]]},"borbo-detecta":{"t":[4,52,7],"p":[[45,0,760,342,380,"cc-by-nc","brianrode",513352207],[45,342,760,302,380,"cc-by-nc","brianrode",555644506]],"n":"Gegenes detecta"},"borbo-fallax":{"t":[4,53,7],"p":[[45,644,760,500,306,"cc-by-nc","Vaughan Jessnitz",629271458],[45,0,1140,486,380,"cc-by-sa","Mark Liptrot",181045334]],"n":"Gegenes fallax"},"borbo-fatuellus":{"t":[4,54,7],"p":[[45,486,1140,500,333,"cc-by-nc","Toby Esplin",558766553],[45,986,1140,380,380,"cc-by","Sunčana Bradley",47758925]]},"borbo-ferruginea":{"t":[4,55,7],"p":[[45,0,1520,500,375,"cc-by-nc","Richard Johnstone",301473936],[45,500,1520,500,375,"cc-by-nc","Richard Johnstone",301912786]]},"borbo-gemella":{"t":[4,56,7],"p":[[45,1000,1520,500,375,"cc-by-nc","Paolo Mazzei",31352647],[45,0,1900,252,380,"cc-by-nc","Peter Small",232907333]]},"borbo-holtzi":{"t":[4,57,7],"p":[[46,0,0,500,375,"cc0","Andrew Deacon",15100821],[46,500,0,500,375,"cc-by-nc","Richard Johnstone",400199157]],"n":"Gegenes holtzi"},"borbo-lugens":{"t":[4,58,7],"p":[[46,1000,0,491,380,"cc-by-nc","Corné Rautenbach",450185611],[46,0,380,318,380,"cc-by-nc","altagray",503723900]]},"borbo-micans":{"t":[4,59,7],"p":[[46,318,380,500,365,"cc-by-nc","Richard Johnstone",305359538],[46,818,380,350,380,"cc-by-nc","Hendrik McCarthy",275405243]],"n":"Gegenes micans"},"fresna-nyassae":{"t":[4,60,7],"p":[[46,0,760,500,375,"cc-by-nc","william van Niekerk",113363247],[46,500,760,500,375,"cc-by","Seth Musker",30490057]]},"gegenes-hottentota":{"t":[4,61,7],"p":[[46,1000,760,500,375,"cc-by-nc","Grant Reed",112685410],[46,0,1140,500,375,"cc-by-nc","Grant Reed",112685407]]},"gegenes-niso":{"t":[4,62,7],"p":[[46,500,1140,500,333,"cc-by-nc","Heather and Andrew Hodgson",46905497],[46,1000,1140,473,380,"cc-by","Sunčana Bradley",167578436]],"n":"Gegenes letterstedti"},"gegenes-pumilio":{"t":[4,63,7],"p":[[46,0,1520,500,375,"cc-by-sa","Zeynel Cebeci",4716023],[46,500,1520,435,380,"cc0","Kelly Abram",589335957]]},"moltena-fiara":{"t":[4,64,7],"p":[[46,935,1520,380,380,"cc-by","Sunčana Bradley",61934871],[46,0,1900,418,380,"cc-by-nc","Peter Vos",15841181]]},"parnara-naso":{"t":[4,65,7],"p":[[47,0,0,500,362,"cc-by-nc","Richard Johnstone",303839911],[47,500,0,500,379,"cc-by-nc","magdastlucia",240115199]],"n":"Parnara monasi"},"parosmodes-morantii":{"t":[4,66,7],"p":[[47,1000,0,500,375,"cc-by-nc","drraath",467109114],[47,0,380,476,380,"cc-by","Sunčana Bradley",105022989]]},"pelopidas-mathias":{"t":[4,67,7],"p":[[47,476,380,438,380,"cc-by-nc","Chrissie Fourie",15936460],[47,914,380,462,380,"cc-by-nc","Nico Vromant",33722973]]},"pelopidas-thrax":{"t":[4,68,7],"p":[[47,0,760,495,380,"cc-by-nc","clicque",244942562],[47,495,760,500,375,"cc-by-nc","Pavel Vojtek",62351159]]},"platylesches-ayresii":{"t":[4,69,7],"p":[[47,995,760,500,375,"cc-by-nc","steveball",50851011],[47,0,1140,432,380,"cc-by-nc","Jaunne-Marelize Van Tonder",25767269]]},"platylesches-moritili":{"t":[4,70,7],"p":[[47,432,1140,369,380,"cc-by-nc","magdastlucia",35123213],[47,801,1140,423,380,"cc-by-nc","Corné Rautenbach",340090840]]},"platylesches-neba":{"t":[4,71,7],"p":[[47,0,1520,452,380,"cc-by-nc","riana60",15402743],[47,452,1520,500,332,"cc-by-nc","Ian McCutcheon",249603613]]},"platylesches-robustus":{"t":[4,72,7],"p":[[47,952,1520,469,380,"cc-by-nc","Corné Rautenbach",351790435],[47,0,1900,474,380,"cc-by-nc","Vaughan Jessnitz",761642724]]},"zenonia-zeno":{"t":[4,73,7],"p":[[48,0,0,500,340,"cc-by-nc","Vaughan Jessnitz",629273371],[48,500,0,500,375,"cc-by-nc","william van Niekerk",113362616]]},"zophopetes-dysmephila":{"t":[4,74,7],"p":[[48,1000,0,214,380,"cc-by-nc","Christopher Hamman",347520806],[48,0,380,494,380,"cc-by-nc","Richard McKibbin",534375681]]}}}</script>
+<script>
+{
+const $=i=>document.getElementById(i), KEY='kzn-butterflies-v1';
+const HN={C:'Coastal belt',F:'Forest',S:'Bushveld',G:'Grassland'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const fams=[], sp=[], by={};
+for(const l of $('data').textContent.trim().split('\n')){
+  if(l[0]=='#'){const [n,s]=l.slice(1).split('|');fams.push({n,s,g:[]})}
+  else if(l[0]=='=')fams.at(-1).g.push({n:l.slice(1),sp:[]});
+  else{const [s,c,h]=l.split('|'),id=s.toLowerCase().replace(' ','-');
+    const alias=/^Charaxes|^Euxanthe/.test(s)?' emperor':/^Cigaritis/.test(s)?' silverline':/^Aloeides/.test(s)?' russet':'';
+    const o={id,s,c,h,f:fams.length-1,k:norm(c+' '+s+alias+' '+c.replace(/'/g,''))};
+    sp.push(o);by[id]=o;fams.at(-1).g.at(-1).sp.push(o)}
+}
+let S={},ui={q:'',v:'all',h:'',w:'list'};
+const PH=JSON.parse($('photos').textContent);
+try{const d=JSON.parse(localStorage.getItem(KEY)||'{}');S=d.S||{};ui={...ui,...d.ui,q:''}}catch(e){}
+const local=()=>{try{localStorage.setItem(KEY,JSON.stringify({S,ui}));return true}catch(e){return false}};
+
+const wing='<svg viewBox="0 0 44 36" aria-hidden="true"><path d="M22 12C18 4 9 1 3 3C1 9 5 17 13 19C8 21 8 28 12 32C17 34 21 28 22 22C23 28 27 34 32 32C36 28 36 21 31 19C39 17 43 9 41 3C35 1 26 4 22 12Z"/><path d="M22 10V25"/></svg>';
+const hab=o=>[...'CFSG'].filter(x=>o.h.includes(x)).map(x=>HN[x]).join(', ');
+const pc=(i,n)=>n>1?100*i/(n-1):0;
+const thumb=id=>{const p=PH.S[id];if(!p)return '>No photo yet';const [f,j,r]=p.t;return `style="background:url(t${f}.webp) ${pc(j%12,12)}% ${pc(j/12|0,r)}%/1200% ${r*100}%">`};
+$('nop').textContent=sp.filter(o=>!PH.S[o.id]).length;
+$('list').innerHTML=fams.map((f,i)=>`<section id="${f.s.toLowerCase()}"><h2>${f.n}<small>${f.s}</small></h2>${f.g.map(g=>`<div class="g"><h3>${g.n}</h3><ul>${g.sp.map(o=>`<li id="r-${o.id}" data-id="${o.id}"><div class="row"><button class="ph" data-a="view" tabindex="-1" aria-hidden="true" ${thumb(o.id)}</button><button class="nm" data-a="view"><b>${esc(o.c)}</b><em>${o.s}</em>${o.h?`<span class="h">${hab(o)}</span>`:''}</button><label class="t"><input type="checkbox" id="c-${o.id}" aria-label="Seen: ${esc(o.c)}">${wing}</label></div><div class="ft" hidden><span class="log"></span><button data-a="edit" aria-label="Details for ${esc(o.c)}" aria-expanded="false">Add details</button></div></li>`).join('')}</ul></div>`).join('')}</section>`).join('');
+$('fam').innerHTML=fams.map(f=>`<a href="#${f.s.toLowerCase()}"><span>${f.n}</span><span></span><i></i></a>`).join('');
+$('tot').textContent=sp.length;
+
+const nice=d=>{const [y,m,a]=d.split('-').map(Number);return y?new Date(y,m-1,a).toLocaleDateString('en-ZA',{day:'numeric',month:'short',year:'numeric'}):''};
+const line=r=>[r.date&&nice(r.date),r.place,r.note].filter(Boolean).join(' · ');
+function row(id){
+  const li=$('r-'+id),r=S[id];if(!li)return;
+  li.classList.toggle('on',!!r);$('c-'+id).checked=!!r;
+  li.querySelector('.ft').hidden=!r;
+  const f=li.querySelector('form'),log=li.querySelector('.log');
+  if(!r&&f)close(id);
+  if(r&&f&&!f.contains(document.activeElement))for(const k of['date','place','note'])f.elements[k].value=r[k]||'';
+  log.textContent=r?line(r):'';li.querySelector('[data-a=edit]').textContent=log.textContent?'Edit':'Add details';log.hidden=!log.textContent||!!li.querySelector('form');
+}
+function totals(){
+  $('n').textContent=sp.filter(o=>S[o.id]).length;
+  [...$('fam').children].forEach((a,i)=>{const all=sp.filter(o=>o.f==i),n=all.filter(o=>S[o.id]).length;
+    a.children[1].textContent=n+' / '+all.length;a.style.setProperty('--w',100*n/all.length+'%')});
+}
+function filter(){
+  const w=norm(ui.q).split(' ').filter(Boolean);let n=0;
+  for(const o of sp){const ok=(ui.v=='all'||(ui.v=='seen')==!!S[o.id])&&(!ui.h||o.h.includes(ui.h))&&w.every(x=>o.k.includes(x));
+    $('r-'+o.id).hidden=!ok;n+=ok}
+  for(const g of document.querySelectorAll('.g'))g.hidden=!g.querySelector('li:not([hidden])');
+  for(const s of document.querySelectorAll('section'))s.hidden=!s.querySelector('.g:not([hidden])');
+  $('shown').textContent=n==sp.length?'Showing all '+n:'Showing '+n+' of '+sp.length;$('none').hidden=n>0;
+  for(const b of $('seg').children)b.setAttribute('aria-pressed',b.dataset.v==ui.v);
+  for(const b of $('view').children)b.setAttribute('aria-pressed',b.dataset.v==ui.w);$('list').className=ui.w;
+}
+const all=()=>{for(const o of sp)row(o.id);totals();filter()};
+
+/* saving: this phone only */
+const say=t=>$('save').textContent=t;
+function put(id,r){
+  if(r)S[id]=r;else delete S[id];
+  if(!local())say('Not saved: storage is blocked or full');
+  row(id);totals();
+}
+/* offline copy, kept by sw.js */
+if(!('serviceWorker' in navigator))say('This browser cannot save the app for offline use');
+else{
+  const sw=navigator.serviceWorker;
+  sw.addEventListener('message',e=>{const m=e.data;if(m.n!=null)say(`Saving for offline: ${m.n} of ${m.of}`);if(m.ok)say('Ready to use offline');if(m.bad)say('Offline copy incomplete. Reopen with a signal')});
+  say('Checking offline copy…');
+  sw.register('sw.js').then(()=>sw.ready).then(r=>r.active.postMessage('check')).catch(()=>{if(sw.controller)sw.controller.postMessage('check');else say('Offline copy not saved. Reopen with a signal')});
+  navigator.storage?.persist?.().catch(()=>{});
+}
+/* backup and import */
+const dump=()=>JSON.stringify({app:'kzn-butterflies',v:1,saved:new Date().toISOString(),seen:S});
+const MON='jan feb mar apr may jun jul aug sep oct nov dec'.split(' ');
+function load(t){
+  const N={};let bad=0;
+  try{const j=JSON.parse(t);for(const [k,r] of Object.entries(j.seen||{}))if(by[k])N[k]={date:/^\d{4}-\d\d-\d\d$/.test(r.date)?r.date:'',place:String(r.place||''),note:String(r.note||'')};else bad++}
+  catch(e){for(const l of t.split('\n')){
+    const m=l.match(/\(([A-Z][a-z]+ [a-z]+)\)(?::\s*(.*))?$/);if(!m)continue;
+    const k=m[1].toLowerCase().replace(' ','-');if(!by[k]){bad++;continue}
+    const p=(m[2]||'').split(' · ').filter(Boolean),d=p[0]?.match(/^(\d{1,2}) ([A-Za-z]{3})[a-z]*\.? (\d{4})$/);let date='';
+    if(d){date=d[3]+'-'+String(MON.indexOf(d[2].toLowerCase())+1).padStart(2,'0')+'-'+d[1].padStart(2,'0');p.shift()}
+    N[k]={date,place:p.shift()||'',note:p.join(' · ')}}}
+  let n=0;for(const k in N){if(!S[k])n++;const o=S[k]||{};S[k]={date:o.date||N[k].date,place:o.place||N[k].place,note:o.note||N[k].note}}
+  const found=Object.keys(N).length,ok=local();all();
+  $('bm').textContent=!found?'No butterflies found in that text.':(ok?'':'Could not save to this phone. ')+`Found ${found}, ${n} new.`+(bad?` ${bad} not recognised.`:'');
+}
+$('bk').onclick=()=>{$('bm').textContent='';$('b').showModal()};$('bx').onclick=()=>$('b').close();
+$('bi').onclick=()=>{load($('bt').value);$('bt').value=''};
+$('bf').onchange=async e=>{const f=e.target.files[0];if(f)load(await f.text());e.target.value=''};
+$('bc').onclick=()=>navigator.clipboard.writeText(dump()).then(()=>$('bm').textContent='Backup copied.',()=>$('bm').textContent='Copying was blocked.');
+$('bs').onclick=async()=>{
+  const f=new File([dump()],'butterfly-backup.json',{type:'application/json'});
+  if(navigator.canShare?.({files:[f]})){try{await navigator.share({files:[f]})}catch(e){if(e.name!='AbortError')$('bm').textContent='Sharing failed. Use Copy backup.'}return}
+  const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=f.name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),9000);
+};
+
+/* details */
+function close(id){const li=$('r-'+id);li.querySelector('form')?.remove();li.querySelector('[data-a=edit]').setAttribute('aria-expanded','false')}
+function edit(id){
+  const li=$('r-'+id),r=S[id];if(!r)return;
+  if(li.querySelector('form')){close(id);row(id);return}
+  li.insertAdjacentHTML('beforeend',`<form><label>Date seen<input type="date" name="date" id="d-${id}"></label><label>Place<input name="place" id="p-${id}" maxlength="120" placeholder="e.g. Oribi Gorge" autocomplete="off"></label><label class="w">Notes<textarea name="note" id="o-${id}" rows="2" maxlength="600"></textarea></label><button>Done</button><button type="button" class="q" data-a="today">Seen today</button></form>`);
+  const f=li.querySelector('form');for(const k of['date','place','note'])f.elements[k].value=r[k]||'';
+  li.querySelector('[data-a=edit]').setAttribute('aria-expanded','true');row(id);
+  let t;const save=()=>{clearTimeout(t);const v={};for(const k of['date','place','note'])v[k]=f.elements[k].value.trim();
+    const c=S[id];if(c&&['date','place','note'].some(k=>(c[k]||'')!=v[k]))put(id,v)};
+  f.addEventListener('input',()=>{clearTimeout(t);t=setTimeout(save,500)});f.addEventListener('change',save);
+  f.addEventListener('submit',e=>{e.preventDefault();save();close(id);row(id);li.querySelector('[data-a=edit]').focus()});
+  f.querySelector('[data-a=today]').onclick=()=>{const d=new Date();f.elements.date.value=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');save()};
+}
+let tt,last;
+function toast(t,id,old,add){last={id,old};$('toast').firstElementChild.textContent=t;$('tadd').hidden=!add;$('tundo').hidden=!id;$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>$('toast').hidden=true,7000)}
+$('list').addEventListener('change',e=>{
+  if(e.target.type!='checkbox')return;const id=e.target.closest('li').dataset.id,old=S[id];
+  put(id,e.target.checked?{date:'',place:'',note:''}:null);
+  toast(by[id].c+(e.target.checked?' ticked':' removed'),id,old,e.target.checked);
+  if(ui.v!='all')filter();
+});
+$('list').addEventListener('click',e=>{const b=e.target.closest('[data-a]'),id=b?.closest('li').dataset.id;if(b?.dataset.a=='edit')edit(id);if(b?.dataset.a=='view')view(id)});
+
+/* photo viewer */
+let cur=null;
+const LN={cc0:'CC0'};
+function view(id){
+  cur=id;const o=by[id],p=PH.S[id];
+  $('vn').textContent=o.c;$('ve').textContent=o.s+(p?.n?' (now '+p.n+')':'');
+  $('vt').textContent=o.h?'Habitat: '+hab(o):'';
+  $('vl').href='https://www.inaturalist.org/search?q='+encodeURIComponent(p?.n||o.s);
+  $('vp').innerHTML=p?p.p.map(([b,x,y,w,h,l,a,n],i)=>`<figure><div role="img" aria-label="${esc(o.c)}, photo ${i+1} of ${p.p.length}" style="aspect-ratio:${w}/${h};max-width:calc(74vh*${w/h});background:url(p${b}.webp) ${1560>w?100*x/(1560-w):0}% ${PH.H[b]>h?100*y/(PH.H[b]-h):0}%/${156000/w}% ${100*PH.H[b]/h}%"></div><figcaption>Photo: <a href="https://www.inaturalist.org/photos/${n}" target="_blank" rel="noopener">${esc(a)}</a>, ${LN[l]||l.toUpperCase().replace('CC-','CC ')}</figcaption></figure>`).join(''):'<p>No openly licensed photo of this species was found yet.</p>';
+  const L=vis(),i=L.indexOf(id);$('vb').disabled=i<1;$('vf').disabled=i<0||i>L.length-2;
+  mark();if(!$('v').open)$('v').showModal();$('v').scrollTop=0;
+}
+const vis=()=>sp.filter(o=>!$('r-'+o.id).hidden).map(o=>o.id);
+function mark(){const s=!!S[cur];$('vs').textContent=s?'Seen':'Mark as seen';$('vs').setAttribute('aria-pressed',s)}
+const step=d=>{const L=vis(),n=L[L.indexOf(cur)+d];if(n)view(n)};
+$('vb').onclick=()=>step(-1);$('vf').onclick=()=>step(1);$('vx').onclick=()=>$('v').close();
+$('vs').onclick=()=>{put(cur,S[cur]?null:{date:'',place:'',note:''});mark()};
+$('v').addEventListener('click',e=>{if(e.target==$('v'))$('v').close()});
+$('v').addEventListener('keydown',e=>{if(e.key=='ArrowLeft')step(-1);if(e.key=='ArrowRight')step(1)});
+$('v').addEventListener('close',()=>{filter();$('r-'+cur)?.scrollIntoView({block:'nearest'})});
+$('view').onclick=e=>{if(e.target.dataset.v){ui.w=e.target.dataset.v;local();filter()}};
+$('tundo').onclick=()=>{put(last.id,last.old||null);filter();$('toast').hidden=true};
+$('tadd').onclick=()=>{const id=last.id;$('toast').hidden=true;ui.w='list';if($('r-'+id).hidden)ui.v='all';filter();if(!$('r-'+id).querySelector('form'))edit(id);$('r-'+id).scrollIntoView({block:'center'});$('p-'+id)?.focus({preventScroll:true})};
+$('q').addEventListener('input',e=>{ui.q=e.target.value;filter()});
+$('seg').onclick=e=>{if(e.target.dataset.v){ui.v=e.target.dataset.v;local();filter()}};
+$('hab').onchange=e=>{ui.h=e.target.value;local();filter()};
+$('clear').onclick=()=>{ui={...ui,q:'',v:'all',h:''};$('q').value=$('hab').value='';local();filter()};
+$('copy').onclick=()=>{const m=sp.filter(o=>S[o.id]);if(!m.length)return toast('Tick a butterfly first');
+  navigator.clipboard.writeText(`KZN butterflies seen: ${m.length} of ${sp.length}\n\n`+m.map(o=>`${o.c} (${o.s})${line(S[o.id])?': '+line(S[o.id]):''}`).join('\n')).then(()=>toast('List copied'),()=>toast('Copying was blocked here'))};
+$('hab').value=ui.h;all();
+}
+</script>
+</body>
+</html>
